@@ -1,0 +1,6 @@
+This page is intended as an index for:
+
+The software design (back end stuff)
+The list of effects
+A page for the software design of each effect (how each effect works)
+A page for the software design of the UI
