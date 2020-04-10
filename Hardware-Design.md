@@ -1,0 +1,1 @@
+This page will document the hardware deisgn.
