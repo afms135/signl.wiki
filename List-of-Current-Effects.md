@@ -5,7 +5,7 @@ The following table lists the effects currently made, the latency incurred by th
 |No signl|The baseline parameters of the measurement setup (no audio routed through the signl hardware)||0.7 (30 samples @ 44.1kHz)|||
 |No effects|The baseline parameters with the signl software running but no effects in the chain||17.2 (759 samples @ 44.1kHz)|51.0||
 |Amplifier||Gain|17.2 (758 samples @ 44.1kHz)|52.1||
-|EQ||Low; Low-mid; High-mid; High|17.2 (759 samples @ 44.1kHz)|54.1||
+|[EQ](https://github.com/afms135/signl/wiki/Equaliser)||Low; Low-mid; High-mid; High|17.2 (759 samples @ 44.1kHz)|54.1||
 |Noise Gate||Threshold; Attack; Release; Amount|17.3 (762 samples @ 44.1kHz)|55.8||
 |Overdrive||Threshold|17.2 (758 samples @ 44.1kHz)|52.2||
 |Reverb||Type; Size; Wet-dry; Level|22.5 (944 samples @ 44.1kHz)|129||
