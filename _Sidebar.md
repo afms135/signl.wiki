@@ -4,6 +4,7 @@
 * [Software Design](https://github.com/afms135/signl/wiki/Software-Design)
   - [User Stories](https://github.com/afms135/signl/wiki/User-Stories)
   - [List of Effects](https://github.com/afms135/signl/wiki/List-of-Current-Effects)
+    * [EQ](https://github.com/afms135/signl/wiki/Equaliser)
 * [Hardware Design](https://github.com/afms135/signl/wiki/Hardware-Design)
   - [Parts List](https://github.com/afms135/signl/wiki/Parts-List)
 * [Project Evaluation](https://github.com/afms135/signl/wiki/Project-Evaluation)
