@@ -4,7 +4,14 @@ Prerequisites
 
 Hardware guide
 
-Software Instiallation 
+Software Instiallation
+
+Install required libraries:
+
+`sudo apt-get update`
+
+`sudo apt-get install jackd2 libjack-jackd2-dev`
+
 - remember submodule
 
 How to run
