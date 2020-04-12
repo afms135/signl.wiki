@@ -10,7 +10,7 @@ Install required libraries:
 
 `sudo apt-get update`
 
-`sudo apt-get install jackd2 libjack-jackd2-dev`
+`sudo apt-get install git jackd2 libjack-jackd2-dev`
 
 - remember submodule
 
