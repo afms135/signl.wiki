@@ -6,6 +6,15 @@ Hardware guide
 
 Software Instiallation
 
+Pi config:
+
+Open `/boot/config.txt` in a text editor:
+
+- Comment out `dtparam=audio=on`
+- Uncomment `#dtparam=spi=on`
+- Add `dtoverlay=audioinjector-wm8731-audio` to end of file
+- reboot
+
 Install required libraries:
 
 `sudo apt-get update`
