@@ -1,1 +1,28 @@
-Featuring the 2 minute walkthrough video, this page will detail each feature of the project, and how to use them.
+<!--- Featuring the 2 minute walkthrough video, this page will detail each feature of the project, and how to use them. --->
+
+# Hardware Overview
+
+This page documents the features of the signl device. Make sure the device has been built according to [these instructions](https://github.com/afms135/signl/wiki/Build-Guide) to access all features of the device.
+
+<img align="right" src="https://github.com/afms135/signl/blob/master/Media/User%20Guide/user00.jpg" width=500>
+
+* **A:** The Inputs - One 1/4" TRS jack for each line level and mic level audio inputs.
+* **B:** The Mic Bias - A potentiometer for controlling the incoming gain of the mic input.
+* **C:** The Screen - An 128x64 LCD screen for viewing the current state of the audio signal chain.
+* **D:** The Knobs - Four control knobs for modifying parameters of each effect in the signal chain.
+* **E:** The Joystick - A five-way (up,down,left,right,in) multidirectional joystick for interacting with the signal chain.
+* **F:** The Outputs - One 1/4" TRS jack for each line level and headphone level audio outputs.
+
+# Software Overview
+| | | 
+| - | - |
+|When the software is first started, the default empty signal chain is loaded in. This is evidenced by the empty line at the top of the screen. The upwards arrow indicates which position in the chain we are currently modifying. By default, this is the first position (farthest to the left). | <img src="https://github.com/afms135/signl/blob/master/Media/User%20Guide/user00b.jpg" width=auto> |
+| To add an effect into the current position, the joystick is moved up or down, scrolling through the installed effects in alphabetical order. The name of the effect is displayed in the bar in the middle of the screen, and the four adjustable parameters aredisplayed in the bottom of the screen. Black bars over each parameter name indicate the current value of each parameter. | <img src="https://github.com/afms135/signl/blob/master/Media/User%20Guide/user01.jpg" width=auto> |
+| The four control knobs on the bottom of the unit (labeled A, B, C and D) can be used to modify the parameters. Knob A modifies the top-left parameter, B modifies the bottom-left, C the top-right, and D the bottom-right. | <img src="https://github.com/afms135/signl/blob/master/Media/User%20Guide/user02.jpg" width=auto> |
+| To move to a new position in the signal chain, the joystick is moved left or right. In this new position, a new effect can be loaded in as above. Note that each installed effect will be loaded in with its own defualt parameter values, which are only modified once the control knobs are moved. | <img src="https://github.com/afms135/signl/blob/master/Media/User%20Guide/user03.jpg" width=auto> |
+| The parameters for each effect are adjusted as descirbed above. | <img src="https://github.com/afms135/signl/blob/master/Media/User%20Guide/user04.jpg" width=auto> |
+| Note that the parameters of any effect in the chain will remain constant, until the effect is selected (by moving left or right along the chain until the arrow is displayed under the effect), and the parameter knobs are adjusted. | <img src="https://github.com/afms135/signl/blob/master/Media/User%20Guide/user05.jpg" width=auto> |
+| The above steps can be repeated until up to five effects are loaded in, each with its parameters tuned.  | <img src="https://github.com/afms135/signl/blob/master/Media/User%20Guide/user06.jpg" width=auto> |
+| The incoming audio signal is routed through each effect sequentially, from left to right, and outputted to the two output 1/4" jacks. | <img src="https://github.com/afms135/signl/blob/master/Media/User%20Guide/user07.jpg" width=auto> |
+| Pushing in the joystick will display the audio levels screen. In this screen, the current signal chain is still visible at the top, but six audio level bars fill the rest of the screen. The first bar represents the incoming audio signal, and the other five bars show the audio level after each effect in the chain.| <img src="https://github.com/afms135/signl/blob/master/Media/User%20Guide/user08.jpg" width=auto> |
+| In this screen, control knob A applies a gain to the incoming signal (before it is processed by the signal chain) between -inf dB and +12 dB, and control knob B applies a similar gain to the outgoing signal (after is has been processed by the signal chain). | <img src="https://github.com/afms135/signl/blob/master/Media/User%20Guide/user09.jpg" width=auto> |
