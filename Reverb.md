@@ -4,7 +4,7 @@ The Reverb plugin is a reverberation effect implemented via two FIR filters. The
 
 Due to the convolvers requiring an input buffer, this effect builds up a buffer of incoming signals before processing them, increasing the latency. Currently this buffer size is set to 256 samples, equating to a delay of 5.33ms (@48kHz).
 
-The 'Type' parameter has five distinct settings, for switching the IRs into the filters. When this is changed, there might be a slight popping sound as the audio buffers update. Therefore it is not adivsed to changed this parameter while performing.
+The 'Type' parameter has five distinct settings, for switching the IRs into the filters. When this is changed, there might be a slight popping sound as the audio buffers update. Therefore it is not adivsed to changed this parameter while performing. This is audible in the video linked above, at 1m33s, when the Type parameter is switched from 3 to 4.
 
 The 'Size' parameter acts as the mix between the two filters.
 
