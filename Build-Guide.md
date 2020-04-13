@@ -27,7 +27,7 @@ Open `/boot/config.txt` in a text editor:
 
 **4. Make**
 
-`cd signl/`
+`cd Software/`
 
 `make`
 
