@@ -4,7 +4,7 @@ Prerequisites
 
 # Hardware guide
 
-# Software Instiallation
+# Software Installation
 
 **1. Pi Configuration**
 
