@@ -1,3 +1,5 @@
+[Click here for an example of this effect in action.](https://youtu.be/YdkAurKg0TQ)
+
 The Saturation plugin is a nonlinear waveshaping effect designed to emulate the sound of a tape saturation. The incoming signal is processed through the following formula:
 
 <p align="center">
