@@ -4,7 +4,7 @@ The Saturation plugin is a nonlinear waveshaping effect designed to emulate the 
   <img src="https://github.com/afms135/signl/blob/master/Media/Saturationequation.gif">
 </p>
 
-Where α is the Drive parameter and β is the Level parameter
+Where x is the input sample, α is the Drive parameter, and β is the Level parameter
 
 The plugin is available in the [saturation.cpp](https://github.com/afms135/signl/blob/master/Software/effects/saturation.cpp) file.
 
