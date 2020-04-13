@@ -5,6 +5,7 @@
   - [User Stories](https://github.com/afms135/signl/wiki/User-Stories)
   - [List of Effects](https://github.com/afms135/signl/wiki/List-of-Current-Effects)
     * [EQ](https://github.com/afms135/signl/wiki/Equaliser)
+    * [Reverb](https://github.com/afms135/signl/wiki/Reverb)
     * [Saturation](https://github.com/afms135/signl/wiki/Saturation)
 * [Hardware Design](https://github.com/afms135/signl/wiki/Hardware-Design)
   - [Parts List](https://github.com/afms135/signl/wiki/Parts-List)
