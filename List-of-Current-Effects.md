@@ -8,7 +8,7 @@ The following table lists the effects currently made, the latency incurred by th
 |[EQ](https://github.com/afms135/signl/wiki/Equaliser)||Low; Low-mid; High-mid; High|17.2 (759 samples @ 44.1kHz)|54.1||
 |Noise Gate||Threshold; Attack; Release; Amount|17.3 (762 samples @ 44.1kHz)|55.8||
 |Overdrive||Threshold|17.2 (758 samples @ 44.1kHz)|52.2||
-|Reverb||Type; Size; Wet-dry; Level|22.5 (944 samples @ 44.1kHz)|129||
+|[Reverb](https://github.com/afms135/signl/wiki/Reverb)||Type; Size; Wet-dry; Level|22.5 (944 samples @ 44.1kHz)|129||
 |[Saturation](https://github.com/afms135/signl/wiki/Saturation)||Gain; Drive; Level|17.2 (758 samples @ 44.1kHz)|52.3||
 |Tremolo||Period; Cut; Fade; Level|17.2 (757 samples @ 44.1kHz)|51.6||
 |Vinyl||Noise; Scratch; Filter; Dry-wet|17.2 (758 samples @ 44.1kHz)|52.3||
