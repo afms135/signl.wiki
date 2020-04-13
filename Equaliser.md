@@ -1,4 +1,12 @@
-The Equaliser (or Equalizer, or EQ) plugin is a parametric EQ effect implemented via four IIR filters. The incoming signal is routed through each filter in parallel, and the results are summed. 
+[Click here for an example of this effect in action.](https://youtu.be/8SMEVX7PXww)
+
+The Equaliser (or Equalizer, or EQ) plugin is a parametric EQ effect implemented via four IIR filters. The incoming signal is routed through each filter in parallel, and the results are summed. The filters are each implemetned via a biquadratic equation. Therefore, each filter has six coefficients, stored in floats, and four z<sup>-1</sup> values, also stored in floats. The output of each filter as calculated via the following formula:
+
+<p align="center">
+  <img src="https://github.com/afms135/signl/blob/master/Media/eqequation.gif">
+</p>
+
+Where y[n] is the output of the filter, and x[n] is the input sample.
 
 The filters are:
 * LOW: A 2nd order low pass filter with cutoff frequency = 150Hz
