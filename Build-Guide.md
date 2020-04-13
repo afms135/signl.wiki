@@ -2,11 +2,11 @@ This page will document how to reproduce the project.
 
 Prerequisites
 
-Hardware guide
+# Hardware guide
 
-Software Instiallation
+# Software Instiallation
 
-Pi config:
+**1. Pi Configuration**
 
 Open `/boot/config.txt` in a text editor:
 
@@ -15,14 +15,24 @@ Open `/boot/config.txt` in a text editor:
 - Add `dtoverlay=audioinjector-wm8731-audio` to end of file
 - reboot
 
-Install required libraries:
+**2. Install required libraries:**
 
 `sudo apt-get update`
 
 `sudo apt-get install git jackd2 libjack-jackd2-dev`
 
-- remember submodule
+**3. Clone the signl repo:**
 
-How to run
+`git clone --recurse-submodules https://github.com/afms135/signl.git`
 
-Link to user guide
+**4. Make**
+
+`cd signl/`
+
+`make`
+
+**5. Run the software**
+
+`./signl`
+
+Once the device has been built and the software installed, visit the [User Guide](https://github.com/afms135/signl/wiki/User-Guide) to see the features.
