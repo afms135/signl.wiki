@@ -18,7 +18,7 @@ The filters are:
 
 The plugin is available in the [eq.cpp](https://github.com/afms135/signl/blob/master/Software/effects/eq.cpp) file, and the IIR coefficients were calculated using the [eq.py](https://github.com/afms135/signl/blob/master/Software/effects/eq.py) file.
 
-The gain of the signal from each filter is controlled by the parameters, which have a range from -inf dB to +6 dB.
+The gain of the signal from each filter is controlled by the parameters, which have a range from -inf dB to +12 dB.
 
 As with most analog EQ effect pedals, the signal is coloured even when the parameters are set equal. The following graph shows the four filters, and the default colouring.
 
@@ -36,7 +36,7 @@ As with most analog EQ effect pedals, the signal is coloured even when the param
 
 Note that the FFTs were smoothed for greater clarity in the graph, but all raw data is available [here](https://github.com/afms135/signl/tree/master/Media/Testing/EQ).
 
-This graph shows that each filter is applying a gain to only the relevant ranges of the frequency spectrum. It also shows that the intended +6dB for each filter is being applied.
+This graph shows that each filter is applying a gain to only the relevant ranges of the frequency spectrum.
 
 The above method was applied again, this time with all parameters set to their default/flat positions, then again with all parameters set to full. The following graph was produced, again compared to the FFT of the raw noise.
 
@@ -44,4 +44,4 @@ The above method was applied again, this time with all parameters set to their d
   <img src="https://github.com/afms135/signl/blob/master/Media/Testing/EQ/Flat.svg">
 </p>
 
-This shows the default colouring of the audio passed through the EQ effect.
+This shows the default colouring of the audio passed through the EQ effect. It also shows that the intended +12 dB for each filter is being applied.
