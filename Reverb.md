@@ -23,31 +23,31 @@ The link at the top of the page provides an audible example of the reverb types 
 ## Reverb Type 1
 
 <p align="center">
-  <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Reverb/Type1.svg">
+  <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Reverb/Type1.png">
 </p>
 
 ## Reverb Type 2
 
 <p align="center">
-  <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Reverb/Type2.svg">
+  <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Reverb/Type2.png">
 </p>
 
 ## Reverb Type 3
 
 <p align="center">
-  <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Reverb/Type3.svg">
+  <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Reverb/Type3.png">
 </p>
 
 ## Reverb Type 4
 
 <p align="center">
-  <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Reverb/Type4.svg">
+  <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Reverb/Type4.png">
 </p>
 
 ## Reverb Type 5
 
 <p align="center">
-  <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Reverb/Type5.svg">
+  <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Reverb/Type5.png">
 </p>
 
 As can be seen, each reverb type has a unique effect on the signal, and generally speaking, as the size parameter increases, the signal intensity increases (or, stays louder for a longer time).
