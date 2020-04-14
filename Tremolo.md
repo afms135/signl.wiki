@@ -21,3 +21,5 @@ The following graphs, produced by the data available [here](https://github.com/a
 <p align="center">
   <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Tremolo/Plots.png">
 </p>
+
+The graphs show that the plugin and its parameters are acting as expected.
