@@ -19,5 +19,5 @@ The plugin is available in the [tremolo.cpp](https://github.com/afms135/signl/bl
 The following graphs, produced by the data available [here](https://github.com/afms135/signl/tree/master/Media/Testing/Tremolo), show the waveforms of a [saturated](https://github.com/afms135/signl/wiki/Saturation) guitar chord, as it has been passed through various combinations of the Tremolo plugin.
 
 <p align="center">
-  <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Tremolo/Plots.svg">
+  <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Tremolo/Plots.png">
 </p>
