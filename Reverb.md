@@ -14,7 +14,7 @@ The 'Dry-Wet' parameter adjusts the amount of non-filtered (raw) audio that is m
 
 The 'Level' parameter can be used to attenuate the output signal from this effect.
 
-The plugin is available in the [reverb.cpp](https://github.com/afms135/signl/blob/master/Software/effects/reverb.cpp) file.
+The plugin is available in the [reverb.cpp](https://github.com/afms135/signl/blob/master/Software/effects/reverb.cpp) file. It is referenced specially in the [Makefile](https://github.com/afms135/signl/blob/master/Software/effects/Makefile), so that the FFT library is compiled into it.
 
 # Testing
 
