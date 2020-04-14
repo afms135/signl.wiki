@@ -20,21 +20,31 @@ The plugin is available in the [reverb.cpp](https://github.com/afms135/signl/blo
 
 The link at the top of the page provides an audible example of the reverb types in action. The following graphs, produced by the data available [here](https://github.com/afms135/signl/tree/master/Media/Testing/Reverb), show the waveforms of a piano note, as it has been passed through each type of reverb. The Dry-Wet and Level parameters were left at their default values when this data was being collected.
 
+## Reverb Type 1
+
 <p align="center">
   <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Reverb/Type1.svg">
 </p>
+
+## Reverb Type 2
 
 <p align="center">
   <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Reverb/Type2.svg">
 </p>
 
+## Reverb Type 3
+
 <p align="center">
   <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Reverb/Type3.svg">
 </p>
 
+## Reverb Type 4
+
 <p align="center">
   <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Reverb/Type4.svg">
 </p>
+
+## Reverb Type 5
 
 <p align="center">
   <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Reverb/Type5.svg">
