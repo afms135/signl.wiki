@@ -1,5 +1,7 @@
 [Click here for an example of this effect in action.](https://youtu.be/8SMEVX7PXww)
 
+# Design
+
 The Equaliser (or Equalizer, or EQ) plugin is a parametric EQ effect implemented via four IIR filters. The incoming signal is routed through each filter in parallel, and the results are summed. The filters are each implemetned via a biquadratic equation. Therefore, each filter has six coefficients, stored in floats, and four z<sup>-1</sup> values, also stored in floats. The output of each filter as calculated via the following formula:
 
 <p align="center">
@@ -22,4 +24,22 @@ As with most analog EQ effect pedals, the signal is coloured even when the param
 
 <p align="center">
   <img src="https://github.com/afms135/signl/blob/master/Media/eqgraph.png">
+</p>
+
+# Testing
+
+30 seconds of noise was generated in a Digital Audio Workstation. The noise was passed through the signl unit with the EQ plugin loaded into the chain. The same raw noise was passed through the effect four times. Each time, all parameters of the EQ plugin were set to zero, except for one which was set high. The resulting audio was passed through an [FFT](https://github.com/afms135/signl/blob/master/Media/Testing/EQ/fft.py). The results was compared to the FFT of the raw noise audio to generate the following graph. 0dB represents unity with the original audio.
+
+<p align="center">
+  <img src="https://github.com/afms135/signl/blob/master/Media/Testing/EQ/Bands.svg">
+</p>
+
+Note that the FFTs were smoothed for greater clarity in the graph, but all raw data is available [here](https://github.com/afms135/signl/tree/master/Media/Testing/EQ).
+
+This graph shows that each filter is applying a gain to only the relevant ranges of the frequency spectrum.
+
+The above method was applied again, this time with all parameters set to their default/flat positions, then again with all parameters set to full. The following graph was produced, again compared to the FFT of the raw noise.
+
+<p align="center">
+  <img src="https://github.com/afms135/signl/blob/master/Media/Testing/EQ/Flat.svg">
 </p>
