@@ -7,6 +7,7 @@
     * [EQ](https://github.com/afms135/signl/wiki/Equaliser)
     * [Reverb](https://github.com/afms135/signl/wiki/Reverb)
     * [Saturation](https://github.com/afms135/signl/wiki/Saturation)
+    * [Tremolo](https://github.com/afms135/signl/wiki/Tremolo)
 * [Hardware Design](https://github.com/afms135/signl/wiki/Hardware-Design)
   - [Parts List](https://github.com/afms135/signl/wiki/Parts-List)
 * [Project Evaluation](https://github.com/afms135/signl/wiki/Project-Evaluation)
