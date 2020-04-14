@@ -2,7 +2,7 @@
 
 # Design
 
-The Reverb plugin is a reverberation effect implemented via two FIR filters. The incoming signal is routed through each filter in parallel, and the results are summed, with some mix level. Each filter has five possible impuse responses (IRs), with the first filter generally having shorted IRs than the second. This allows the mixing parameter to have the effect of increasing the 'size' of the reverberation space. The filters are each implemetned via a partitioned non-uniform FFTConvolver, available [here](https://github.com/HiFi-LoFi/FFTConvolver). 
+The Reverb plugin is a reverberation effect implemented via two FIR filters. The incoming signal is routed through each filter in parallel, and the results are summed, with some mix level. Each filter has five possible impuse responses (IRs), with the first filter generally having shorted IRs than the second. This allows the mixing parameter to have the effect of increasing the 'size' of the reverberation space. The filters are each implemetned via a partitioned non-uniform [FFTConvolver](https://github.com/HiFi-LoFi/FFTConvolver). 
 
 Due to the convolvers requiring an input buffer, this effect builds up a buffer of incoming signals before processing them, increasing the latency. Currently this buffer size is set to 256 samples, equating to a delay of 5.33ms (@48kHz).
 
