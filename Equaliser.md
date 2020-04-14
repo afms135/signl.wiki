@@ -43,3 +43,5 @@ The above method was applied again, this time with all parameters set to their d
 <p align="center">
   <img src="https://github.com/afms135/signl/blob/master/Media/Testing/EQ/Flat.svg">
 </p>
+
+This shows the default colouring of the audio passed through the EQ effect.
