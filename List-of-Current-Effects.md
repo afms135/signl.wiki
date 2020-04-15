@@ -33,7 +33,7 @@ The connection from Output A to Input B was removed. Instead, Output A was conne
   <img src="https://github.com/afms135/signl/blob/master/Media/Latencytest2.png">
 </p>
 
-This setup was used to measure the latencies incurred by the signl hardware.
+This setup was used to measure the latencies incurred by the signl hardware. It was also used to produce the examples/graphs of each effect, as found on their individual Wiki pages.
 
 # CPU Monitoring
 
