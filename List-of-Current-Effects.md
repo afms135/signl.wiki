@@ -1,4 +1,6 @@
-The following table lists the effects currently made, the latency incurred by them, and the CPU load each of them entails as measured by htop on a Raspberry Pi 3 B+.
+# Overview
+
+The following table lists the effects currently made, the latency incurred by them, and the CPU load each of them entails on a Raspberry Pi 3 B+.
 
 | Effect name | Effect desription | Effect Parameters | Latency incurred (ms) | CPU Load (%) | Video Example |
 |-------------|-------------------|-------------------|-----------------------|--------------|---------------|
@@ -12,3 +14,23 @@ The following table lists the effects currently made, the latency incurred by th
 |[Saturation](https://github.com/afms135/signl/wiki/Saturation)||Gain; Drive; Level|17.2 (758 samples @ 44.1kHz)|52.3|[Link](https://youtu.be/YdkAurKg0TQ)|
 |[Tremolo](https://github.com/afms135/signl/wiki/Tremolo)||Period; Cut; Fade; Level|17.2 (757 samples @ 44.1kHz)|51.6|[Link](https://youtu.be/4tspnqTaZAI)|
 |[Vinyl](https://github.com/afms135/signl/wiki/Vinyl)||Noise; Scratch; Filter; Dry-wet|17.2 (758 samples @ 44.1kHz)|52.3|[Link](https://youtu.be/nHvLnzhitBw)|
+
+# Latency Testing
+
+The plugin latencies were measured using a Digital Audio Workstation (DAW) and an Audio Interface.
+
+An instrument was plugged into Input A of the Audio Interface. This input was internally routed to Output A, and to the DAW. Output A was connected externally to Input B. Input B was routed internally to the DAW.
+
+<p align="center">
+  <img src="https://github.com/afms135/signl/blob/master/Media/Latencytest1.png">
+</p>
+
+This setup generated the baseline measurement of 0.7ms.
+
+The connection from Output A to Input B was removed. Instead, Output A was connected to the signl hardware. The output of the signl hardware was connected to Input B. Nothing was changed to the internal routing of the Audio interface, nor to the DAW.
+
+<p align="center">
+  <img src="https://github.com/afms135/signl/blob/master/Media/Latencytest2.png">
+</p>
+
+This setup was used to measure the latencies incurred by the signl hardware.
