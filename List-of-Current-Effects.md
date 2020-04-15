@@ -34,3 +34,7 @@ The connection from Output A to Input B was removed. Instead, Output A was conne
 </p>
 
 This setup was used to measure the latencies incurred by the signl hardware.
+
+# CPU Monitoring
+
+_htop_ was run on the Raspberry Pi Model 3 B+ while the signl software was running, to generate the CPU load values in the above table. Note that the Raspberry Pi Model 3 B+ has four cores, so the maximum CPU load possible is 400%.
