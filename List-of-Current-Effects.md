@@ -11,7 +11,7 @@ The following table lists the effects currently made, the latency incurred by th
 |[Noise Gate](https://github.com/afms135/signl/wiki/Noise-Gate)||Threshold; Attack; Release; Amount|17.3 (762 samples @ 44.1kHz)|55.8||
 |Overdrive||Threshold|17.2 (758 samples @ 44.1kHz)|52.2||
 |[Reverb](https://github.com/afms135/signl/wiki/Reverb)||Type; Size; Wet-dry; Level|22.5 (944 samples @ 44.1kHz)|129|[Link](https://youtu.be/k1lGXs-a-Tc)|
-|[Saturation](https://github.com/afms135/signl/wiki/Saturation)||Gain; Drive; Level|17.2 (758 samples @ 44.1kHz)|52.3|[Link](https://youtu.be/YdkAurKg0TQ)|
+|[Saturation](https://github.com/afms135/signl/wiki/Saturation)||Gain; Drive; Level|17.2 (758 samples @ 44.1kHz)|52.3|[Link](https://youtu.be/G-kbv8MkwMc)|
 |[Tremolo](https://github.com/afms135/signl/wiki/Tremolo)||Period; Cut; Fade; Level|17.2 (757 samples @ 44.1kHz)|51.6|[Link](https://youtu.be/4tspnqTaZAI)|
 |[Vinyl](https://github.com/afms135/signl/wiki/Vinyl)||Noise; Scratch; Filter; Dry-wet|17.2 (758 samples @ 44.1kHz)|52.3|[Link](https://youtu.be/nHvLnzhitBw)|
 
