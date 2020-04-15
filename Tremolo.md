@@ -2,7 +2,7 @@
 
 # Design
 
-The tremolo plugin periodically modulates the volume of the incoming signal. The modulation is in the form of a square wave, with the period of the wave adjustable. When the square wave is 'high', the volume is unchanged, and when it is 'low' the volume is reduced. The amount that the volume is reduced is adjustable. The slew rate of the square wave is also adjustable.
+The Tremolo plugin periodically modulates the volume of the incoming signal. The modulation is in the form of a square wave, with the period of the wave adjustable. When the square wave is 'high', the volume is unchanged, and when it is 'low' the volume is reduced. The amount that the volume is reduced is adjustable. The slew rate of the square wave is also adjustable.
 
 The 'Period' parameter adjusts the half-period of the square wave modulator from 2400 samples (0.05s @ 48kHz) to 26400 samples (0.55s @ 48kHz). Default value is 14400 samples.
 
