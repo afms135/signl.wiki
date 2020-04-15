@@ -12,7 +12,7 @@ Where x is the input sample, α is the Drive parameter, and β is the Level para
 
 The plugin is available in the [saturation.cpp](https://github.com/afms135/signl/blob/master/Software/effects/saturation.cpp) file.
 
-The Drive parameter in the above equation is affected by both the Drive and Gain parameters of the UI.
+The Drive parameter in the above equation is affected by both the **Drive** and **Gain** parameters of the UI.
 
 # Testing
 
