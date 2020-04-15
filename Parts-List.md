@@ -17,7 +17,7 @@
 | TACTILE JOYSTICK             | SW1                                 | JS5208           | JS5208*                        | 1        |
 | MONOCHROME LCD               | DS1                                 | DOGM128W-6       | DOGM128W*                      | 1        |
 | OFFBOARD CONNECTOR           | RV1, RV2, RV3, RV4                  | 10k              | Molex_KK-25-1x03-Vertical      | 4        |
-| OFFBOARD CONNECTOR           | RV5                                 | 100K             | Molex_KK-25-1x03-Vertical      | 1        |
+| OFFBOARD CONNECTOR           | RV5                                 | 100k             | Molex_KK-25-1x03-Vertical      | 1        |
 | OFFBOARD CONNECTOR           | J2                                  | MICIN            | Molex_KK-25-1x02-Vertical      | 1        |
 | OFFBOARD CONNECTOR           | J1                                  | LINEIN           | Molex_KK-25-1x03-Vertical      | 1        |
 | OFFBOARD CONNECTOR           | J4                                  | LOUT             | Molex_KK-25-1x03-Vertical      | 1        |
@@ -25,4 +25,4 @@
 | OFFBOARD CONNECTOR           | J3                                  | Raspberry_Pi_2_3 | PinHeader-2x20-2.54mm-Vertical | 1        |
 | RASPBERRY PI 3 MODEL B+      |                                     |                  |                                | 1        |
 | CONTROL POTENTIOMETER        | RV1, RV2, RV3, RV4                  | 10k LINEAR       |                                | 4        |
-| BIAS POTENTIOMETER           | RV5                                 | 100K LINEAR      |                                | 1        |
+| BIAS POTENTIOMETER           | RV5                                 | 100k LINEAR      |                                | 1        |
