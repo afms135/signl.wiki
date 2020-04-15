@@ -15,3 +15,29 @@ The **Amount** parameter adjusts the level of attenuation applied to the signal 
 The _hold_ value is fixed at 1440 samples (30ms @ 48kHz).
 
 The plugin is available in the [gate.cpp](https://github.com/afms135/signl/blob/master/Software/effects/gate.cpp) file.
+
+# Testing
+
+Two audio files of a guitar note played with a high noise floor were produced for testing. The first has a staccato note, while in the second the note was left to decay naturally. The data is available [here](https://github.com/afms135/signl/tree/master/Media/Testing/Noise%20Gate), and the following graphs show the raw signals.
+
+<p align="center">
+  <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Noise%20Gate/RAW.png">
+</p>
+
+Firstly, the signals were processed via the Noise Gate plugin's default parameters, giving the following graphs. Note that the latency caused by the testing setup has been manually compensated, however the alignment may not be perfect. The graphs however still show the general effect of the plugin.
+
+<p align="center">
+  <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Noise%20Gate/DEF.png">
+</p>
+
+The parameters were changed (Threshold = 0.1; Attack = 4752 samples; Release = 28493 samples; Amount = 1.), and the following graphs produced.
+
+<p align="center">
+  <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Noise%20Gate/A.png">
+</p>
+
+The parameters were changed again (Threshold = 0.2; Attack = 432 samples; Release = 3346 samples; Amount = 0.5), and the following graphs produced.
+
+<p align="center">
+  <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Noise%20Gate/B.png">
+</p>
