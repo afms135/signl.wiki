@@ -28,7 +28,11 @@ As with most analog EQ effect pedals, the signal is coloured even when the param
 
 # Testing
 
-30 seconds of noise was generated in a Digital Audio Workstation. The noise was passed through the signl unit with the EQ plugin loaded into the chain. The same raw noise was passed through the effect four times. Each time, all parameters of the EQ plugin were set to zero, except for one which was set high. The resulting audio was passed through an [FFT](https://github.com/afms135/signl/blob/master/Media/Testing/EQ/fft.py). The results was compared to the FFT of the raw noise audio to generate the following graph. 0dB represents unity with the original audio.
+30 seconds of noise was generated in a Digital Audio Workstation. The noise was passed through the signl unit with the EQ plugin loaded into the chain. 
+
+## Individual Filters
+
+The raw noise was passed through the effect four times. Each time, all parameters of the EQ plugin were set to zero, except for one which was set high. The resulting audio was passed through an [FFT](https://github.com/afms135/signl/blob/master/Media/Testing/EQ/fft.py). The results was compared to the FFT of the raw noise audio to generate the following graph. Because of attenuation in the testing setup which was not properly accounted for, -5dB represents unity with the original audio.
 
 <p align="center">
   <img src="https://github.com/afms135/signl/blob/master/Media/Testing/EQ/Bands.svg">
@@ -36,7 +40,9 @@ As with most analog EQ effect pedals, the signal is coloured even when the param
 
 Note that the FFTs were smoothed for greater clarity in the graph, but all raw data is available [here](https://github.com/afms135/signl/tree/master/Media/Testing/EQ).
 
-This graph shows that each filter is applying a gain to only the relevant ranges of the frequency spectrum.
+This graph shows that each filter is applying a gain to only the relevant ranges of the frequency spectrum. It also shows that the intended +12 dB for each filter is being applied.
+
+## Full range (All Filters)
 
 The above method was applied again, this time with all parameters set to their default/flat positions, then again with all parameters set to full. The following graph was produced, again compared to the FFT of the raw noise.
 
@@ -44,4 +50,4 @@ The above method was applied again, this time with all parameters set to their d
   <img src="https://github.com/afms135/signl/blob/master/Media/Testing/EQ/Flat.svg">
 </p>
 
-This shows the default colouring of the audio passed through the EQ effect. It also shows that the intended +12 dB for each filter is being applied.
+This shows the default colouring of the audio passed through the EQ effect. 
