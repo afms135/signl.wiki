@@ -1,1 +1,1 @@
-This page will document the software design of the GUI.
+The [User Guide](https://github.com/afms135/signl/wiki/User-Guide) covers the features of the GUI. 
