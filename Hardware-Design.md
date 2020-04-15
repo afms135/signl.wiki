@@ -1,1 +1,2 @@
-This page will document the hardware deisgn.
+This page will document the hardware design
+![](Media/BlockDiagram.png)
