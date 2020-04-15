@@ -1,22 +1,28 @@
-|Part|Number|Quantity|URL|
-|----|------|--------|---|
-|ADC/DAC|WM8731SEDS|1|https://www.mouser.co.uk/ProductDetail/Cirrus-Logic/WM8731SEDS-V?qs=sGAEpiMZZMthNezIpKscMWquczdXLZMI
-|ADC|MCP3004|1|https://uk.rs-online.com/web/p/general-purpose-adcs/6696060/
-|LCD|DOGM128W|1|https://uk.rs-online.com/web/p/lcd-monochrome-displays/7588686/
-|JOYSTICK|JS5208|1|https://www.mouser.co.uk/ProductDetail/E-Switch/JS5208?qs=sGAEpiMZZMsFLoxuNbFfpUsU3AOHqZt7e%2FjKUvEjAlY%3D
-|CONTROL POTENTIOMETER|RV16AF|4|https://www.rapidonline.com/taiwan-alpha-rv16af-10k-lin-16mm-metal-case-pcb-potentiometer-65-0715
-|0805 RESISTOR|10kOhm|7| |
-|0603 CAPACITOR|1uF|9| |
-|TANTALUM CAPACITOR|1uF|6| |
-|Raspberry Pi 3 Model B+| |1|https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/|
-|0805 RESISTOR|47kOhm|5| |
-|0805 RESISTOR|100Ohm|3| |
-|EXTERNAL OSCILLATOR|CO4305-12.000|1|https://ie.rs-online.com/web/p/crystal-oscillators/7079659/
-|0805 RESISTOR|5.6kOhm|4| |
-|0805 RESISTOR|680Ohm|1| |
-|0603 CAPACITOR|220pF|3| |
-|ELECTROLYTIC CAPACITOR|220uF|2| |
-|0603 CAPACITOR|220pF|3| |
-|0805 CAPACITOR|0.1uF|5| |
-|TANTALUM CAPACITOR|10uF|5| |
-|MIC-BIAS POTENTIOMETER|RV16AF|1|https://www.rapidonline.com/taiwan-alpha-rv16af-100k-linear-16mm-metal-case-solder-lug-potentiometer-65-0756
+| Part                         | Silkscreen Reference                | Value            | Footprint                      | Quantity |
+|------------------------------|-------------------------------------|------------------|--------------------------------|----------|
+| TANTALUM CAPACITOR           | C8, C12, C15, C16, C27, C28         | 1u               | 3528-12                        | 6        |
+| TANTALUM CAPACITOR           | C17, C18, C24, C25, C26             | 10u              | 7343-15                        | 5        |
+| ELECTROLYTIC CAPACITOR       | C29, C30                            | 220u             | CP_Elec_8x10                   | 2        |
+| MULTILAYER CERAMIC CAPACITOR | C1, C2, C3, C4, C5, C6, C7, C9, C10 | 1u               | 0603_1608                      | 9        |
+| MULTILAYER CERAMIC CAPACITOR | C11, C13, C14                       | 220p             | 0603_1608                      | 3        |
+| MULTILAYER CERAMIC CAPACITOR | C19, C20, C21, C22, C23             | 0.1u             | 0805_2012                      | 5        |
+| RESISTOR                     | R1, R2, R3, R4, R5, R12, R13        | 10k              | 0805_2012                      | 7        |
+| RESISTOR                     | R6, R15, R16, R17, R18              | 47k              | 0805_2012                      | 5        |
+| RESISTOR                     | R7, R8, R9, R10                     | 5.6k             | 0805_2012                      | 4        |
+| RESISTOR                     | R14, R19, R20                       | 100              | 0805_2012                      | 3        |
+| RESISTOR                     | R11                                 | 680              | 0805_2012                      | 1        |
+| 10-bit ADC                   | U1                                  | MCP3004          | SOIC-14                        | 1        |
+| AUDIO CODEC                  | U2                                  | WM8731SEDS       | SSOP-28                        | 1        |
+| 12 MHz CLOCK OSCILLATOR      | Y1                                  | CO4305-12.000    | CO4305-12.000*                 | 1        |
+| TACTILE JOYSTICK             | SW1                                 | JS5208           | JS5208*                        | 1        |
+| MONOCHROME LCD               | DS1                                 | DOGM128W-6       | DOGM128W*                      | 1        |
+| OFFBOARD CONNECTOR           | RV1, RV2, RV3, RV4                  | 10k              | Molex_KK-25-1x03-Vertical      | 4        |
+| OFFBOARD CONNECTOR           | RV5                                 | 100K             | Molex_KK-25-1x03-Vertical      | 1        |
+| OFFBOARD CONNECTOR           | J2                                  | MICIN            | Molex_KK-25-1x02-Vertical      | 1        |
+| OFFBOARD CONNECTOR           | J1                                  | LINEIN           | Molex_KK-25-1x03-Vertical      | 1        |
+| OFFBOARD CONNECTOR           | J4                                  | LOUT             | Molex_KK-25-1x03-Vertical      | 1        |
+| OFFBOARD CONNECTOR           | J5                                  | HPOUT            | Molex_KK-25-1x03-Vertical      | 1        |
+| OFFBOARD CONNECTOR           | J3                                  | Raspberry_Pi_2_3 | PinHeader-2x20-2.54mm-Vertical | 1        |
+| RASPBERRY PI 3 MODEL B+      |                                     |                  |                                | 1        |
+| CONTROL POTENTIOMETER        | RV1, RV2, RV3, RV4                  | 10k LINEAR       |                                | 4        |
+| BIAS POTENTIOMETER           | RV5                                 | 100K LINEAR      |                                | 1        |
