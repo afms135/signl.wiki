@@ -24,11 +24,17 @@ Two audio files of a guitar note played with a high noise floor were produced fo
   <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Noise%20Gate/RAW.png">
 </p>
 
+## Default Parameters
+
 Firstly, the signals were processed via the Noise Gate plugin's default parameters, giving the following graphs. Note that the latency caused by the testing setup has been manually compensated, however the alignment may not be perfect. The graphs however still show the general effect of the plugin.
 
 <p align="center">
   <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Noise%20Gate/DEF.png">
 </p>
+
+As shown, while the raw signal is below the threshold it is attenuated. While the signal is above the threshold it is unnaffected. The _attack_ time is too short to see on the graph, but the _release_ time is visible on the second graph as the slow ramp down once the signal has decayed. It can also be seen that the raw signal exceeded the threshold after some time in the _release_ state (at around 145000 samples), as the attenuation was removed again, before the plugin entered the _release_ state once more. Because the **Amount** parameter was not 1., the decay of the note is still somewhat visible after the _release_ phase is over.
+
+## Custom Parameters A
 
 The parameters were changed (Threshold = 0.1; Attack = 4752 samples; Release = 28493 samples; Amount = 1.), and the following graphs produced.
 
@@ -36,8 +42,14 @@ The parameters were changed (Threshold = 0.1; Attack = 4752 samples; Release = 2
   <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Noise%20Gate/A.png">
 </p>
 
-The parameters were changed again (Threshold = 0.2; Attack = 432 samples; Release = 3346 samples; Amount = 0.5), and the following graphs produced.
+The longer _attack_ time allows the gradual removal of the attenuation to be visible. The longer release time is also visible. Because the **Amount** parameter is 1., the natural decay of the note is not visible after the _release_ phase.
+
+## Custom Parameters B
+
+The parameters were changed again (Threshold = 0.25; Attack = 432 samples; Release = 3346 samples; Amount = 0.5), and the following graphs produced.
 
 <p align="center">
   <img src="https://github.com/afms135/signl/blob/master/Media/Testing/Noise%20Gate/B.png">
 </p>
+
+With a higher **Threshold** parameter, the _release_ phase is entered much sooner than in the other examples. However because the **Amount** parameter is lower, the signal is not attenuated as drastically.
