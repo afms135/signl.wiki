@@ -26,3 +26,5 @@
 | RASPBERRY PI 3 MODEL B+      |                                     |                  |                                | 1        |
 | CONTROL POTENTIOMETER        | RV1, RV2, RV3, RV4                  | 10k LINEAR       |                                | 4        |
 | BIAS POTENTIOMETER           | RV5                                 | 100k LINEAR      |                                | 1        |
+
+*Schematic symbols and footprints for use with KiCAD have been included Hardware/signl.lib and https://github.com/afms135/signl/tree/master/Hardware/signl.pretty
