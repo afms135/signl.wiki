@@ -1,2 +1,2 @@
 This page will document the hardware design
-![](Media/BlockDiagram.png)
+![](https://github.com/afms135/signl/blob/master/Media/BlockDiagram.png)
