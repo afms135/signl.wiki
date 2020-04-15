@@ -28,7 +28,7 @@ As with most analog EQ effect pedals, the signal is coloured even when the param
 
 # Testing
 
-30 seconds of noise was generated in a Digital Audio Workstation. The noise was passed through the signl unit with the EQ plugin loaded into the chain. 
+30 seconds of noise was generated in a Digital Audio Workstation. The noise was passed through the signl unit with the EQ plugin loaded into the chain. The effect on the signal phase has not been considered in the testing performed.
 
 ## Individual Filters
 
