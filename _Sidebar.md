@@ -1,5 +1,5 @@
 * [Home](https://github.com/afms135/signl/wiki)
-* [Application/User Stories](https://github.com/afms135/signl/wiki/User-Stories)
+* [Applications/User Stories](https://github.com/afms135/signl/wiki/User-Stories)
 * [Demonstration](https://github.com/afms135/signl/wiki/Demonstration)
 * [Build Guide](https://github.com/afms135/signl/wiki/Build-Guide)
 * [User Guide](https://github.com/afms135/signl/wiki/User-Guide)
