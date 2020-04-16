@@ -1,0 +1,1 @@
+This page will document the software structure of each effect - i.e. how to make new effects.
