@@ -1,3 +1,9 @@
+The following parts list is exhaustive, including all passive and active electronics and hardware necessary to construct the final system.
+A more intuitive bill of materials has been generated LINK, using the KiCAD plugin LINK. 
+Part specific datasheets and supplier links can be found as part of the schematic sheet LINK.
+
+
+
 | Part                         | Silkscreen Reference                | Value            | Footprint                      | Quantity |
 |------------------------------|-------------------------------------|------------------|--------------------------------|----------|
 | TANTALUM CAPACITOR           | C8, C12, C15, C16, C27, C28         | 1u               | 3528-12                        | 6        |
@@ -26,5 +32,5 @@
 | RASPBERRY PI 3 MODEL B+      |                                     |                  |                                | 1        |
 | CONTROL POTENTIOMETER        | RV1, RV2, RV3, RV4                  | 10k LINEAR       |                                | 4        |
 | BIAS POTENTIOMETER           | RV5                                 | 100k LINEAR      |                                | 1        |
-
+| 1/4" STEREO AUDIO JACK       | J1, J2, J4, J5                      |                  |NMJ6HCD2 TRS Stereo Jack        | 4        |
 *Schematic symbols and footprints for use with KiCAD have been included Hardware/signl.lib and https://github.com/afms135/signl/tree/master/Hardware/signl.pretty
