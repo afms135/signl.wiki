@@ -1,1 +1,1 @@
-This page will document the software structure of each effect - i.e. how to make new effects.
+This page will document the software structure of a template effect - i.e. how to make new effects.
