@@ -1,1 +1,3 @@
 This page will host the evaluation of the project.
+
+Did the project meet the intentions/user stories? Was it real-time? look at the marking matrix for the course...
