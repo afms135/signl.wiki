@@ -1,0 +1,9 @@
+It's hard to convey the versatility of the unit without a live demonstration, so we've tried our best to provide video evidence of the project in use. Our [Youtube channel](https://www.youtube.com/channel/UChTp4nFLsnpuzNy29fdVIeA) hosts these videos. This page indexes each video.
+
+* **[Device Walkthrough](https://youtu.be/WcyoIrp74zg)**
+* **Individual Effects**
+  * **[EQ](https://youtu.be/klTTlYW0cqM)**
+  * **[Reverb](https://youtu.be/AYRzLQji43U)**
+  * **[Saturation](https://youtu.be/G-kbv8MkwMc)**
+  * **[Tremolo](https://youtu.be/sro5m3ehwaQ)**
+  * **[Vinyl](https://youtu.be/Z1icfRjlE8I)**
