@@ -1,6 +1,6 @@
 The following parts list is exhaustive, including all passive and active electronics and hardware necessary to construct the final system.
-A more intuitive bill of materials has been generated LINK, using the KiCAD plugin LINK. 
-Part specific datasheets and supplier links can be found as part of the schematic sheet LINK.
+A more intuitive bill of materials has been generated and is available here: [Hardware/bom/BillOfMaterials.html](https://github.com/afms135/signl/blob/master/Hardware/bom/BillOfMaterials.html), using the KiCAD plugin [InteractiveHtmlBom](https://github.com/openscopeproject/InteractiveHtmlBom).
+Part specific datasheets and supplier links can be found as part of the schematic sheet [Hardware/Hardware.sch](https://github.com/afms135/signl/blob/master/Hardware/Hardware.sch).
 
 
 
@@ -33,4 +33,6 @@ Part specific datasheets and supplier links can be found as part of the schemati
 | CONTROL POTENTIOMETER        | RV1, RV2, RV3, RV4                  | 10k LINEAR       |                                | 4        |
 | BIAS POTENTIOMETER           | RV5                                 | 100k LINEAR      |                                | 1        |
 | 1/4" STEREO AUDIO JACK       | J1, J2, J4, J5                      |                  |NMJ6HCD2 TRS Stereo Jack        | 4        |
-*Schematic symbols and footprints for use with KiCAD have been included Hardware/signl.lib and https://github.com/afms135/signl/tree/master/Hardware/signl.pretty
+
+
+*Schematic symbols and footprints for use with KiCAD have been included [Hardware/signl.lib](https://github.com/afms135/signl/blob/master/Hardware/signl.lib) and [Hardware/signl.pretty](https://github.com/afms135/signl/tree/master/Hardware/signl.pretty).
