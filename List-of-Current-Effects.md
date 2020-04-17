@@ -9,7 +9,7 @@ The following table lists the effects currently made, the latency incurred by th
 |Amplifier||Gain|17.2 (758 samples @ 44.1kHz)|52.1||
 |[EQ](https://github.com/afms135/signl/wiki/Equaliser)|A parametric EQ effect with four parallel filters.|Low; Low-mid; High-mid; High|17.2 (759 samples @ 44.1kHz)|54.1|[Link](https://youtu.be/klTTlYW0cqM)|
 |[Noise Gate](https://github.com/afms135/signl/wiki/Noise-Gate)|A gate to attenuate the signal while it is below a set threshold, while leaving it unaffected above the threshold.|Threshold; Attack; Release; Amount|17.3 (762 samples @ 44.1kHz)|55.8||
-|[Overdrive](https://github.com/afms135/signl/wiki/Overdrive)||Threshold|17.2 (758 samples @ 44.1kHz)|52.2||
+|[Overdrive](https://github.com/afms135/signl/wiki/Overdrive)|A nonlinear effect to simulate the effect of a guitar overdrive pedal.|Threshold|17.2 (758 samples @ 44.1kHz)|52.2||
 |[Reverb](https://github.com/afms135/signl/wiki/Reverb)|A reverberation effect to simulate the effect of a real acoustic space.|Type; Size; Wet-dry; Level|22.5 (944 samples @ 44.1kHz)|129|[Link](https://youtu.be/AYRzLQji43U)|
 |[Saturation](https://github.com/afms135/signl/wiki/Saturation)|A nonlinear effect to simulate the effect of saturation caused by some analog medium (tape recorders or valve amplifiers for example).|Gain; Drive; Level|17.2 (758 samples @ 44.1kHz)|52.3|[Link](https://youtu.be/G-kbv8MkwMc)|
 |[Tremolo](https://github.com/afms135/signl/wiki/Tremolo)|An amplitude modulation effect.|Period; Cut; Fade; Level|17.2 (757 samples @ 44.1kHz)|51.6|[Link](https://youtu.be/sro5m3ehwaQ)|
