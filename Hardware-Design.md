@@ -3,11 +3,12 @@
 
 ## Components
 ### Audio Codec
-### Monochrome Display
-### Supplementary ADC
+![](https://github.com/afms135/signl/blob/master/Media/audio_interface.png)
+### Human Interface
+![](https://github.com/afms135/signl/blob/master/Media/human_interface.png)
 
 ## PCB Design
-### Schematic
+
 ## Physical Construction
 
 
