@@ -7,3 +7,5 @@ It's hard to convey the versatility of the unit without a live demonstration, so
   * **[Saturation](https://youtu.be/G-kbv8MkwMc)**
   * **[Tremolo](https://youtu.be/sro5m3ehwaQ)**
   * **[Vinyl](https://youtu.be/Z1icfRjlE8I)**
+* **Full Signal Chains**
+  * **[LoFi Beat](https://youtu.be/aZrBEt753IY)**
