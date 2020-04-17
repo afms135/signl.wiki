@@ -6,6 +6,8 @@ Prerequisites
 
 # Software Installation
 
+The hardware can also be configured using the `setup.sh` script in the repository.
+
 **1. Pi Configuration**
 
 Open `/boot/config.txt` in a text editor:
@@ -33,7 +35,11 @@ Open `/boot/config.txt` in a text editor:
 
 **5. Run the software**
 
-`JACK_NO_AUDIO_RESERVATION=1 jackd -P75 -dalsa -dhw:0 -r48000 -p256 -n2`
+First run the following command to start the JACK daemon in the background:
+
+`JACK_NO_AUDIO_RESERVATION=1 jackd -P75 -dalsa -dhw:0 -r48000 -p256 -n2 &`
+
+Then start the _signl_ software:
 
 `./signl`
 
