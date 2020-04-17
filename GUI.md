@@ -39,3 +39,5 @@ There are two display states, which are toggled by pressing in on the joystick. 
 The top row shows photos of the display in _param\_view_. The bottom row shows _level\_view_.
 
 ![GUI Photos](https://github.com/afms135/signl/blob/master/Media/gui_photos.jpg)
+
+It has proven slightly difficult to achieve high quality photos of the screen because it is quite reflective.
