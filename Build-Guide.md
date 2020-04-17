@@ -39,6 +39,8 @@ First run the following command to start the JACK daemon in the background:
 
 `JACK_NO_AUDIO_RESERVATION=1 jackd -P75 -dalsa -dhw:0 -r48000 -p256 -n2 &`
 
+This configures JACK using a 48kHz sample rate and with a buffer size of 256 samples.
+
 Then start the _signl_ software:
 
 `./signl`
