@@ -9,6 +9,7 @@
   - [List of Effects](https://github.com/afms135/signl/wiki/List-of-Current-Effects)
     * [EQ](https://github.com/afms135/signl/wiki/Equaliser)
     * [Noise Gate](https://github.com/afms135/signl/wiki/Noise-Gate)
+    * [Overdrive](https://github.com/afms135/signl/wiki/Overdrive)
     * [Reverb](https://github.com/afms135/signl/wiki/Reverb)
     * [Saturation](https://github.com/afms135/signl/wiki/Saturation)
     * [Tremolo](https://github.com/afms135/signl/wiki/Tremolo)
