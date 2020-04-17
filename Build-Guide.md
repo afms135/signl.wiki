@@ -1,8 +1,27 @@
 This page will document how to reproduce the project.
 
-Prerequisites
+# Prerequisites
+- Main signl printed circuit board.
+- 4x 1/4" Stereo audio jack breakout boards.
+- Components listed in [Parts List.](https://github.com/afms135/signl/wiki/Parts-List)
 
 # Hardware guide
+## Electronics
+- Solder all components to the main PCB, except the LCD display.
+- Use solder to bridge the on-board jumper, which determines the I<sup>2</sup>C address. When connected to ground (marked 1 on silkscreen), the address will be 0011010.
+- Space the LCD at approximately 5mm before soldering, this will account for the joystick height allowing correct alignment to the lasercut faceplate.
+- Solder the jack breakout boards and connect via 22AWG stranded wire and molex crimped connectors.
+- Connect signl to the Raspberry Pi GPIO via a 40-pin GPIO female-female cable.
+
+The electronics construction is now complete.
+
+## Mechanical
+- Use the included .DXF files located at Hardware/Enclosure/FaceplateBACK.DXF and Hardware/Enclosure/FaceplateFRONT.DXF, the faceplate can be lasercut. Online services are also available to perform this.
+- Locate the assembled circuit board against the lasercut components and affix using M2 machine screws.
+- Solidworks and .STEP files (Hardware/Enclosure/Box.SLDPRT) have been included to allow 3D printing of a back enclosure, which may also be affixed using M2 fasteners. 
+- 3D print and attach the joystick button (Hardware/Enclosure/JoystickButton.STEP).
+
+The mechanical construction of the project is complete.
 
 # Software Installation
 
