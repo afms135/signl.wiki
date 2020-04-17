@@ -6,7 +6,7 @@ The Overdrive plugin is a three layer waveshaping effect designed to emulate the
   <img src="https://github.com/afms135/signl/blob/master/Media/overdriveequation.gif">
 </p>
 
-Where x is the absolute value of the input sample, and **Threshold** is the effect's only parameter.
+Where _x_ is the absolute value of the input sample, and **Threshold** is the effect's only parameter.
 
 The first layer is linear, the second layer is nonlinear and the third layer is clipping.
 
