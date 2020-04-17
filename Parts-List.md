@@ -33,6 +33,7 @@ Part specific datasheets and supplier links* can be found as part of the schemat
 | CONTROL POTENTIOMETER        | RV1, RV2, RV3, RV4                  | 10k LINEAR       |                                | 4        |
 | BIAS POTENTIOMETER           | RV5                                 | 100k LINEAR      |                                | 1        |
 | 1/4" STEREO AUDIO JACK       | J1, J2, J4, J5                      |                  |NMJ6HCD2 TRS Stereo Jack        | 4        |
-
+|3mm CAST ACRYLIC SHEET        |                                     | A4 Sheet         |                                                                      | 1        |
+|M2 MACHINE SCREW              |                                     |                  |                                                             | 4        |              
 
 **Schematic symbols and footprints for use with KiCAD have been included [Hardware/signl.lib](https://github.com/afms135/signl/blob/master/Hardware/signl.lib) and [Hardware/signl.pretty](https://github.com/afms135/signl/tree/master/Hardware/signl.pretty).
