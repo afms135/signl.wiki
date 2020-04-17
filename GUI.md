@@ -20,7 +20,7 @@ The _putchar_ function takes a char argument, and uses a list of [predefined Spr
 
 The _putstring_ function uses the _putchar_ function to write a string to the display, keeping track of a cursor and updating it when a char is written, a space is needed, or a newline character is found. This aligned all chars in the string on the display
 
-The _putrect_ function prints a rectanlge on the display, but uses the LCD's _invpixel_ function, which allows the rectangle to be "overlayed" over an existing sprite (or char), so that both the art and the rectangle can still be seen.
+The _putrect_ function prints a rectangle on the display, but uses the LCD's _invpixel_ function, which allows the rectangle to be "overlayed" over an existing sprite (or char), so that both the art and the rectangle can still be seen.
 
 ## Public Members
 
