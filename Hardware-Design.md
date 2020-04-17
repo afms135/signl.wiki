@@ -8,6 +8,8 @@
 ![](https://github.com/afms135/signl/blob/master/Media/human_interface.png)
 
 ## PCB Design
+![](https://github.com/afms135/signl/blob/master/Hardware/RenderBackPerp.png)
+![](https://github.com/afms135/signl/blob/master/Hardware/Render_front.png)
 
 ## Physical Construction
 
