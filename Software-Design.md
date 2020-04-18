@@ -1,4 +1,4 @@
-This page is intended as an index for:
+Index for software design:
 
 * [Overall software structure](https://github.com/afms135/signl/wiki/Software-Structure)
 * [Back-end software design](https://github.com/afms135/signl/wiki/Back-end-Software)
