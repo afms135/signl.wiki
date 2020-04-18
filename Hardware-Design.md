@@ -26,6 +26,7 @@ The PCB was designed as a add-on to the Raspberry Pi, to be connected via a 40-p
 - Ease of physical construction.
 - Proper decoupling of integrated components and analog signal integrity.
 - Clear on-board marking to ease manufacture.
+
 Relevant 3D models for components were found, enabling a full 3D model of the board and better design of an enclosure. Renders of the PCB included:
 ![](https://github.com/afms135/signl/blob/master/Hardware/RenderBackPerp.png)
 
