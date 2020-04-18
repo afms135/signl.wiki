@@ -33,6 +33,7 @@ Part specific datasheets and supplier links* can be found as part of the schemat
 | CONTROL POTENTIOMETER        | RV1, RV2, RV3, RV4                  | 10k LINEAR       |                                | 4        |
 | BIAS POTENTIOMETER           | RV5                                 | 100k LINEAR      |                                | 1        |
 | 1/4" STEREO AUDIO JACK       | J1, J2, J4, J5                      |                  |NMJ6HCD2 TRS Stereo Jack        | 4        |
+| GPIO RIBBON CABLE            | J3                                  |                  |                                |    | 1      |
 |3mm CAST ACRYLIC SHEET        |                                     | A4 Sheet         |                                                                      | 1        |
 |M2 MACHINE SCREW              |                                     |                  |                                                             | 4        |              
 
