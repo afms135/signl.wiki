@@ -8,6 +8,8 @@ The following sections list the [User Stories](https://github.com/afms135/signl/
 
 In this project, a software was created for the Rasperry Pi which interfaced with the [custom analogue hardware circuitry](https://github.com/afms135/signl/wiki/Hardware-Design), and a latency of 17.2ms was measured from audio input to audio output. [Multiple audio plugins](https://github.com/afms135/signl/wiki/List-of-Current-Effects) were created which could be run within this software to apply some effect to the audio without increasing this latency. [Buffer-based audio effects](https://github.com/afms135/signl/wiki/Reverb) were also proven to work, however these increased the latency (in the case of the Reverb plugin, by 5.3ms. 
 
+Incoming audio is converted to the digital domain by the Audio CODEC, and transferred to the Raspberry Pi via I2S. The 17.2ms latency is based on the JACK daemon used on the Pi to collect the incoming samples. As long as each effect takes no longer than one sample to process the incoming sample, the daemon takes the processed output and sends it to the Audio CODEC via I2S for conversion to the analogue domain.
+
 The issue of what counts as "noticeable latency" is subjective, and noting that sound takes [around 3ms](https://en.wikipedia.org/wiki/Speed_of_sound) to travel 1m through air the answer becomes ever less clear. Nevertheless, it is useful to attempt to find some metric to determine whether the latency incurred by this project is "noticeable". While [30ms](https://ccrma.stanford.edu/groups/soundwire/publications/papers/schuett_honorThesis2002.pdf) is commonly cited for ensemble performance, the authors of this project cited [this paper](https://www.bosepro.community/g/portable/fileSendAction/fcType/0/fcOid/39737446028128322/filePointer/39596708534277207/fodoid/39596708534277203/AES_Latency.pdf) during the initial presentation. As the testing for this project used primarily an electric guitar with wedge speakers (and competing multi-effects units are often advertised for guitarists), the results from Figure 28 of this paper are used to evaluate the project. 17.2ms gives a 'Fair' confidence value of around 70%. The extra 5.3ms from the Reverb plugin however reduce this to 0%.
 
 While the issue of noticeable latency is subjective, these results are consistent with the opinion of the project authors, which is that the signal processing adds no more noticeable latency than [similar audio effects units](https://en.wikipedia.org/wiki/Latency_(audio)#Live_signal_processing).
@@ -33,8 +35,25 @@ As shown in the ["Full Signal Chain" demonstration videos](https://github.com/af
 The [GUI](https://github.com/afms135/signl/wiki/GUI) displays a sprite, or icon, for each of the effects in the chain. These are updated as the chain is altered, as seen in the [demonstration videos](https://github.com/afms135/signl/wiki/Demonstration). The [effect manager class](https://github.com/afms135/signl/wiki/Back-end-Software) is used to read the state of the current effect chain. 
 
 ### As a user, I want to see the volume levels at each point in the signal chain.
+
+When the joystick is pushed in, the [GUI](https://github.com/afms135/signl/wiki/GUI) changes state. In the "Level View" state, volume levels are shown for each point in the signal chain. This is shown in the ["Full Signal Chain" demonstration videos](https://github.com/afms135/signl/wiki/Demonstration).
+
 ### As a user, I want an easy-to-understand interface.
+
+To achieve a simple, understandable interfect, the hardware interface was limited to four knobs and one joystick. The display is a 128x64 pixel LCD, allowing enough information to be delivered to the user about the state of the current effects chain.
+
 ### As a user, I want a portable, low cost unit.
+
+An enclosure for the unit was designed, although due to manufacturing limitations imposed by unforseen quarantining, it was not fully realised. However, is was designed with a half-rack width, for use with other consumer audio units. The full unit is powered by the Raspberry Pi power cable.
+
+All parts for the project were procured with a £40 budget, not including the Raspberry Pi.
+
 ### As a developer, I want clear instructions for reproducing the hardware and software.
+
+A [Build Guide](https://github.com/afms135/signl/wiki/Build-Guide) was written to aid reproducability, and all software _and_ hardware designs (schematics, PCBs, enclosure) are hosted in this repository. 
+
+This Wiki was written to give further aid to anyone wishing to reproduce the system.
+
 ### As a developer, I want a template for creating new effects.
 
+Within the Wiki, a page was dedicated to help other developers understand how to [create new effects](https://github.com/afms135/signl/wiki/Effect-Design) for the project.
