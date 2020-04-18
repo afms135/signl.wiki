@@ -16,6 +16,7 @@
     * [Vinyl](https://github.com/afms135/signl/wiki/Vinyl)
   - [Effect Design](https://github.com/afms135/signl/wiki/Effect-Design)
   - [GUI](https://github.com/afms135/signl/wiki/GUI)
+    * [Tuner](https://github.com/afms135/signl/wiki/Tuner)
   - [Continuous Integration](https://github.com/afms135/signl/wiki/Continuous-Integration)
 * [Hardware Design](https://github.com/afms135/signl/wiki/Hardware-Design)
   - [Parts List](https://github.com/afms135/signl/wiki/Parts-List)
