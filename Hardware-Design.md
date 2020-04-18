@@ -13,9 +13,15 @@ The primary component for the real-time audio functionality is the Wolfson WM873
 
 ### Human Interface
 ![](https://github.com/afms135/signl/blob/master/Media/human_interface.png)
+To allow easy interaction with the GUI, a tactile multi-directional joystick was used. This is easy to implement and allows navigation of multiple menus within the GUI.
+
+Four potentiometers are used to control parameters of the effects selected, allowing fast musical experimentation. To enable communication between the potentiometers and the Raspberry Pi (which has entirely digital GPIO). An additional Analog-to-Digital converter was chosen, which communicates via SPI. The Microchip MCP3004 was used predominantly for its quad-channel and low cost, as it only determines control parameters 10-bit resolution is sufficient.
+
+A clear display is necessary to allow headless operation and improve the overall usability of the device, a simple 128x64 pixel LCD was chosen. The included transflective coating, paired with the monochromatic LCD gives high contrast and visibility to the user. The additional components were chosen based on manufacturer recommendations.
 
 ## PCB Design
 ![](https://github.com/afms135/signl/blob/master/Hardware/RenderBackPerp.png)
+
 ![](https://github.com/afms135/signl/blob/master/Hardware/Render_front.png)
 
 ## Physical Construction
