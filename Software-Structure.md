@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/afms135/signl/master/Media/software.png">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/afms135/signl/master/Media/effect_chain.png">
+</p>
+
 This page will describe the overall structure of the software.
 
 Jack client deals with input output.
