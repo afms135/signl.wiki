@@ -20,10 +20,25 @@ Four potentiometers are used to control parameters of the effects selected, allo
 A clear display is necessary to allow headless operation and improve the overall usability of the device, a simple 128x64 pixel LCD was chosen. The included transflective coating, paired with the monochromatic LCD gives high contrast and visibility to the user. The additional components were chosen based on manufacturer recommendations.
 
 ## PCB Design
+The PCB was designed as a add-on to the Raspberry Pi, to be connected via a 40-pin ribbon cable. This removed the restrictions imposed by the standard Pi-Hat format. The main design goals of this PCB were:
+- Ease of physical construction.
+- Proper decoupling of integrated components and analog signal integrity.
+- Clear on-board marking to ease manufacture.
+Relevant 3D models for components were found, enabling a full 3D model of the board and better design of an enclosure. Renders of the PCB included:
 ![](https://github.com/afms135/signl/blob/master/Hardware/RenderBackPerp.png)
 
 ![](https://github.com/afms135/signl/blob/master/Hardware/Render_front.png)
 
-## Physical Construction
+Alongside the main PCB, a secondary PCB design was fabricated to ease mounting of the 1/4" audio jacks. This is only necessary when using the board mount variety of jack and so may not be needed. This does however allow easy disassembly and even changing the design to use any variety of audio connector.
 
+## Physical Construction
+![](https://github.com/afms135/signl/blob/master/Media/faceplate_dimensions.png)
+
+
+The enclosure for signl is designed to fit within a half width studio rack, mounting via the faceplate. The faceplate is constructed of 3mm Acrylic sheet, which can be lasercut and etched. To protect the electronics and house the Raspberry Pi, a box enclosure was also designed though not manufactured (See README.md). 
+
+A rendered model of signl:
+![](https://github.com/afms135/signl/blob/master/Media/FullRender.png)
+
+All 3D models are included here: [Hardware/Enclosure](https://github.com/afms135/signl/tree/master/Hardware/Enclosure).
 
