@@ -19,6 +19,8 @@ Four potentiometers are used to control parameters of the effects selected, allo
 
 A clear display is necessary to allow headless operation and improve the overall usability of the device, a simple 128x64 pixel LCD was chosen. The included transflective coating, paired with the monochromatic LCD gives high contrast and visibility to the user. The additional components were chosen based on manufacturer recommendations.
 
+Software classes were written to interface with each of these components, available here: [Software/hw](https://github.com/afms135/signl/tree/master/Software/hw).
+
 ## PCB Design
 The PCB was designed as a add-on to the Raspberry Pi, to be connected via a 40-pin ribbon cable. This removed the restrictions imposed by the standard Pi-Hat format. The main design goals of this PCB were:
 - Ease of physical construction.
