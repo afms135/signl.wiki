@@ -9,7 +9,7 @@ The following diagram represents the electronics of _signl_. Components within t
 The electronics of this system can be categorised into two functions, processing audio and enabling user interaction. 
 ### Audio Codec
 ![](https://github.com/afms135/signl/blob/master/Media/audio_interface.png)
-The primary component for the real-time audio functionality is the Wolfson WM8731 audio CODEC. This integrated CODEC allows both input and output of audio signals at line and headphone level output. By using an integrated CODEC such as this, analog circuit design is minimised, ensuring signal integrity. External passive components were connected according to manufacturer specifications [WM8731 Datasheet](https://statics.cirrus.com/pubs/proDatasheet/WM8731_v4.9.pdf).
+The primary component for the real-time audio functionality is the Wolfson WM8731 audio CODEC. This integrated CODEC allows both input and output of audio signals at line and headphone level output. By using an integrated CODEC such as this, analog circuit design is minimised, ensuring signal integrity. The WM8731 can be controlled through I<sup>2</sup>C and audio communicated via the I<sup>2</sup>S digital audio interface, both interfaces are available through the Raspberry Pi GPIO. External passive components were connected according to manufacturer specifications [WM8731 Datasheet](https://statics.cirrus.com/pubs/proDatasheet/WM8731_v4.9.pdf).
 
 ### Human Interface
 ![](https://github.com/afms135/signl/blob/master/Media/human_interface.png)
