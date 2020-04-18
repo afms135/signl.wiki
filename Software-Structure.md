@@ -25,7 +25,7 @@ This effect chain contains a list of selectable effects used by the JACK callbac
 
 Each position in the effect chain (column in the above diagram) contains a list of effects, managed by the `effect_list` class which swaps out effects as nessesary. These effects are loaded and instantiated at startup by the `effect_manager` class. This in effect creates a "slot machine" like operation of the effect chain.
 
-The main application reads the joystick input and parameter knobs and uses this data to mutate the state of the effect_chain, swapping effects out and changing their parameters
+The main application reads the joystick input and parameter knobs and uses this data to mutate the state of the effect_chain, swapping effects out and changing their parameters.
 
 Finally, there is a configurable input and output gain at the begining and end of the signal chain.
 
