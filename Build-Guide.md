@@ -1,8 +1,8 @@
 This page will document how to reproduce the project.
 
 # Prerequisites
-- Main signl printed circuit board.
-- 4x 1/4" Stereo audio jack breakout boards.
+- Main signl printed circuit [board](https://github.com/afms135/signl/tree/master/Hardware/gerbers).
+- 4x 1/4" Stereo audio jack breakout [boards](https://github.com/afms135/signl/tree/master/Hardware%20Accessories/Jack%20Breakout/Traces).
 - Components listed in [Parts List.](https://github.com/afms135/signl/wiki/Parts-List)
 
 # Hardware guide
@@ -11,15 +11,15 @@ This page will document how to reproduce the project.
 - Use solder to bridge the on-board jumper, which determines the I<sup>2</sup>C address. When connected to ground (marked 1 on silkscreen), the I<sup>2</sup>C address will be 0x1A.
 - Space the LCD at approximately 5mm before soldering, this will account for the joystick height allowing correct alignment to the lasercut faceplate.
 - Solder the jack breakout boards and connect via 22AWG stranded wire and molex crimped connectors.
-- Connect signl to the Raspberry Pi GPIO via a 40-pin GPIO female-female cable.
+- Connect signl to the Raspberry Pi GPIO via a [40-pin GPIO female-female cable](https://thepihut.com/products/gpio-ribbon-cable-for-raspberry-pi-40-pins).
 
 The electronics construction is now complete.
 
 ## Mechanical
-- Use the included .DXF files located at Hardware/Enclosure/FaceplateBACK.DXF and Hardware/Enclosure/FaceplateFRONT.DXF, the faceplate can be lasercut. Online services are also available to perform this.
+- Use the included .DXF files located at [Hardware/Enclosure/FaceplateBACK.DXF](https://github.com/afms135/signl/blob/master/Hardware/Enclosure/FaceplateBACK.DXF) and [Hardware/Enclosure/FaceplateFRONT.DXF](https://github.com/afms135/signl/blob/master/Hardware/Enclosure/FaceplateFRONT.DXF), the faceplate can be lasercut. Online services are also available to perform this.
 - Locate the assembled circuit board against the lasercut components and affix using M2 machine screws.
-- Solidworks and .STEP files (Hardware/Enclosure/Box.SLDPRT) have been included to allow 3D printing of a back enclosure, which may also be affixed using M2 fasteners. 
-- 3D print and attach the joystick button (Hardware/Enclosure/JoystickButton.STEP).
+- Solidworks and .STEP files ([Hardware/Enclosure/Box.SLDPRT](https://github.com/afms135/signl/tree/master/Hardware/Enclosure)) have been included to allow 3D printing of a box enclosure, which may also be affixed using M2 fasteners. 
+- 3D print and attach the joystick button ([Hardware/Enclosure/JoystickButton.STEP](https://github.com/afms135/signl/blob/master/Hardware/Enclosure/JoystickButton.STEP)).
 
 The mechanical construction of the project is complete.
 
