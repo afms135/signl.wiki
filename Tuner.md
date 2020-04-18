@@ -2,7 +2,7 @@ Once the jey features of the project had been achieved (modifiable effect chain,
 
 Effect was created, with the last commit (to date) of the branch [here](https://github.com/afms135/signl/commit/af4ef87c2833d9f289b5b653fc9419dccaee8651), however the branch was not merged to master as the implementation was not as useful as the excpected result.
 
-Video
+[Click here to see the Tuner in action.](https://youtu.be/6i7st_sS_oA)
 
 # Design
 
