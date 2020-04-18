@@ -1,6 +1,6 @@
-Once the jey features of the project had been achieved (modifiable effect chain, real-time processing, tunable parameters, visual feedback), all was left to do was to create more plugins.One [idea](https://github.com/afms135/signl/issues/10), highlighted on the 4th of March, was to have a plugin which could help a guitarist (or musician with some other instrument) tune. 
+Once the jey features of the project had been achieved (modifiable effect chain, real-time processing, tunable parameters, visual feedback), all was left to do was to create more plugins. One [idea](https://github.com/afms135/signl/issues/10), highlighted on the 4th of March, was to have a plugin which could help a guitarist (or musician with some other instrument) tune. 
 
-Effect was created, with the last commit (to date) of the branch [here](https://github.com/afms135/signl/commit/af4ef87c2833d9f289b5b653fc9419dccaee8651), however the branch was not merged to master as the implementation was not as useful as the excpected result.
+Effect was created, with the last commit (to date) of the branch [here](https://github.com/afms135/signl/commit/d6a944ba589614cd389db122ca66fb5193d99894), however the branch was not merged to master as the implementation was not as useful as the excpected result.
 
 [Click here to see the Tuner in action.](https://youtu.be/tHRZgi3-ybM)
 
