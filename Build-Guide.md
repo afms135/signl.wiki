@@ -8,7 +8,7 @@ This page will document how to reproduce the project.
 # Hardware guide
 ## Electronics
 - Solder all components to the main PCB, except the LCD display.
-- Use solder to bridge the on-board jumper, which determines the I<sup>2</sup>C address. When connected to ground (marked 1 on silkscreen), the address will be 0011010.
+- Use solder to bridge the on-board jumper, which determines the I<sup>2</sup>C address. When connected to ground (marked 1 on silkscreen), the I<sup>2</sup>C address will be 0x1A.
 - Space the LCD at approximately 5mm before soldering, this will account for the joystick height allowing correct alignment to the lasercut faceplate.
 - Solder the jack breakout boards and connect via 22AWG stranded wire and molex crimped connectors.
 - Connect signl to the Raspberry Pi GPIO via a 40-pin GPIO female-female cable.
