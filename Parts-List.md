@@ -2,7 +2,7 @@ The following parts list is exhaustive, including all passive and active electro
 A more intuitive bill of materials has been generated and is available here: [Hardware/bom/BillOfMaterials.html](https://github.com/afms135/signl/blob/master/Hardware/bom/BillOfMaterials.html), using the KiCAD plugin [InteractiveHtmlBom](https://github.com/openscopeproject/InteractiveHtmlBom). This can be viewed in any web browser for an easy assembly and purchasing experience.
 Part specific datasheets and supplier links* can be found as part of the schematic sheet [Hardware/Hardware.sch](https://github.com/afms135/signl/blob/master/Hardware/Hardware.sch) and bill of materials.
 
-*Supplier choice is not intended to promote these distributors, as such manufacturer datasheet links are included to allow comparable parts and suppliers to be used.
+*Supplier choice is not intended to promote these distributors, as such, manufacturer datasheet links are included to allow comparable parts and suppliers to be used.
 
 | Part                         | Silkscreen Reference                | Value            | Footprint                      | Quantity |
 |------------------------------|-------------------------------------|------------------|--------------------------------|----------|
