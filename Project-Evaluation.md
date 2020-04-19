@@ -36,7 +36,7 @@ When the joystick is pushed in, the [GUI](https://github.com/afms135/signl/wiki/
 
 ### As a user, I want an easy-to-understand interface.
 
-To achieve a simple, understandable interfect, the hardware interface was limited to four knobs and one joystick. The display is a 128x64 pixel LCD, allowing enough information to be delivered to the user about the state of the current effects chain.
+To achieve a simple, understandable interface, the hardware interface was limited to four knobs and one joystick. The display is a 128x64 pixel LCD, allowing enough information to be delivered to the user about the state of the current effects chain.
 
 ### As a user, I want a portable, low cost unit.
 
