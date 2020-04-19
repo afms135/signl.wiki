@@ -16,7 +16,7 @@ The project is marketed as a device for musicians. The following stories define 
 
 # As a developer...
 
-As the porject is open-source, other possible user stories involved software developers (or possibly even musicians who have knowledge of software and want to contribute). The following user stories define the tools required to aid further development of the open-source project.
+As the project is open-source, other possible user stories involved software developers (or possibly even musicians who have knowledge of software and want to contribute). The following user stories define the tools required to aid further development of the open-source project.
 
 * As a developer, I want clear instructions for reproducing the hardware and software.
 * As a developer, I want a template for creating new effects.
