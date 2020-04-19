@@ -14,7 +14,7 @@ The frequency was determined using the following formula:
 
 Where _km_ is the FFT bin with the maximum value, _Fs_ is the sampling rate, and _N_ is the length of the `tuner_array`.
 
-The maximum buffer size of incoming audio was found to be 32768 samples, as any more than this would cause a segmentation fault. With a linear FFT being performed, it was therefore found that the resulting resolution was 1.46Hz. Because the implementation was searching for the peak frequency - for a standard tuning guitar the fundamental frequencies on the fretboard are roughly in the range 100-1kHz - the implementation provided only three or four degrees of separation between the lower notes. This was deemed unacceptable for use as a tuning aid.
+The maximum buffer size of incoming audio was found to be 32768 samples, as any more than this would cause a segmentation fault. With a linear FFT being performed, it was therefore found that the resulting resolution was 1.46Hz. Because the implementation was searching for the peak frequency - for a standard tuning guitar the fundamental frequencies on the fretboard are roughly in the range 100Hz-1kHz - the implementation provided only three or four degrees of separation between the lower notes. This was deemed unacceptable for use as a tuning aid.
 
 <p align="center">
   <a href="https://youtu.be/tHRZgi3-ybM">
