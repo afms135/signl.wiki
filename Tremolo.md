@@ -1,4 +1,8 @@
-[Click here for an example of this effect in action.](https://youtu.be/sro5m3ehwaQ)
+<p align="center">
+  <a href="https://youtu.be/sro5m3ehwaQ">
+  <img src="https://github.com/afms135/signl/blob/master/Media/Video%20Thumbnails/tremolo.png" width=25%>
+  </a>
+</p>
 
 # Design
 
