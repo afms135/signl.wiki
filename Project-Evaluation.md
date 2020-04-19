@@ -60,4 +60,4 @@ The User Stories, as set out at the beginning of the project, have all been met.
 
 [More effects were identified](https://github.com/afms135/signl/issues), but have not yet been created. However, the various methods of altering the audio signal listed above prove that there is the ability for many different interesting effects to be built for the _signl_ project in the future.
 
-Extended goals, such as the Tuner function, were also met. 
+Extended goals, such as the Tuner function, were also met. Between the Tuner and the Levels view, it has been shown that the project can also be used to display information about the audio signal, with or without the processing aspect. The use of display states allows this to be extended further.
