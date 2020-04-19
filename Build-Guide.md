@@ -22,6 +22,7 @@ The electronics construction is now complete.
 - Locate the assembled circuit board against the lasercut components and affix using M2 machine screws.
 - Solidworks and .STEP files ([Hardware/Enclosure/Box.SLDPRT](https://github.com/afms135/signl/tree/master/Hardware/Enclosure)) have been included to allow 3D printing of a box enclosure, which may also be affixed using M2 fasteners. 
 - 3D print and attach the joystick button ([Hardware/Enclosure/JoystickButton.STEP](https://github.com/afms135/signl/blob/master/Hardware/Enclosure/JoystickButton.STEP)).
+- Optionally: To mark the inputs and outputs (and make it look great!), designs for a [vinyl graphic](https://github.com/afms135/signl/blob/master/Hardware/Enclosure/Faceplate%20Graphics.pdf) are available. Simply print onto self-adhesive vinyl sheet and adhere it to the faceplate.
 
 ![](https://github.com/afms135/signl/blob/master/Media/MidAssembly.jpg)
 
