@@ -51,7 +51,7 @@ The frequency is then calculated as:
 Sine waves were generated at fixed frequencies by a Digital Audio Workstation, and fed into the unit with the Tuner state active. The software was modified to output the measured frequency. The following table shows the results.
 
 <table>
-      <th rowspan=3>Actual Frequency (Hz)/Note name</th>
+      <th rowspan=3>Actual Frequency (Hz) (Note name)</th>
       <th rowspan=2 colspan=2>Naïve design</th>
       <th rowspan=2 colspan=2>Interpolation only</th>
       <th colspan=4>Window & Interpolation</th>
@@ -70,7 +70,7 @@ Sine waves were generated at fixed frequencies by a Digital Audio Workstation, a
       <th>Relative Error (%)</td>
    </tr>
    <tr>
-      <td align=right>51.91</td>
+      <td align=right>51.91 (G#/Ab1)</td>
       <td align=right>51.27</td>
       <td align=right>1.2329</td>
       <td align=right>51.39</td>
@@ -81,7 +81,7 @@ Sine waves were generated at fixed frequencies by a Digital Audio Workstation, a
       <td align=right>0.6935</td>
    </tr>
    <tr>
-      <td align=right>73.42</td>
+      <td align=right>73.42 (D2)</td>
       <td align=right>73.24</td>
       <td align=right>0.2452</td>
       <td align=right>73.20</td>
@@ -92,7 +92,7 @@ Sine waves were generated at fixed frequencies by a Digital Audio Workstation, a
       <td align=right>0.2315</td>
    </tr>
    <tr>
-      <td align=right>110.00</td>
+      <td align=right>110.00 (A2)</td>
       <td align=right>109.86</td>
       <td align=right>0.1273</td>
       <td align=right>109.80</td>
@@ -103,7 +103,7 @@ Sine waves were generated at fixed frequencies by a Digital Audio Workstation, a
       <td align=right>0.1364</td>
    </tr>
    <tr>
-      <td align=right>261.63</td>
+      <td align=right>261.63 (C4)</td>
       <td align=right>260.74</td>
       <td align=right>0.3402</td>
       <td align=right>261.44</td>
@@ -114,7 +114,7 @@ Sine waves were generated at fixed frequencies by a Digital Audio Workstation, a
       <td align=right>0.0650</td>
    </tr>
    <tr>
-      <td align=right>349.23</td>
+      <td align=right>349.23 (F4)</td>
       <td align=right>348.63</td>
       <td align=right>0.1718</td>
       <td align=right>349.27</td>
@@ -125,7 +125,7 @@ Sine waves were generated at fixed frequencies by a Digital Audio Workstation, a
       <td align=right>0.0000</td>
    </tr>
    <tr>
-      <td align=right>440.00</td>
+      <td align=right>440.00 (A4)</td>
       <td align=right>440.92</td>
       <td align=right>0.2091</td>
       <td align=right>440.70</td>
@@ -136,7 +136,7 @@ Sine waves were generated at fixed frequencies by a Digital Audio Workstation, a
       <td align=right>0.1682</td>
    </tr>
    <tr>
-      <td align=right>622.25</td>
+      <td align=right>622.25 (D#/Eb5)</td>
       <td align=right>624.02</td>
       <td align=right>0.2845</td>
       <td align=right>623.82</td>
@@ -147,7 +147,7 @@ Sine waves were generated at fixed frequencies by a Digital Audio Workstation, a
       <td align=right>0.2587</td>
    </tr>
    <tr>
-      <td align=right>987.77</td>
+      <td align=right>987.77 (B5)</td>
       <td align=right>991.70</td>
       <td align=right>0.3979</td>
       <td align=right>991.55</td>
@@ -158,7 +158,7 @@ Sine waves were generated at fixed frequencies by a Digital Audio Workstation, a
       <td align=right>0.3553</td>
    </tr>
    <tr>
-      <td align=right>1479.98</td>
+      <td align=right>1479.98 (F#/Gb6)</td>
       <td align=right>1486.82</td>
       <td align=right>0.4622</td>
       <td align=right>1486.97</td>
