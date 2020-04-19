@@ -21,7 +21,7 @@ This page documents how to reproduce the project.
 The electronics construction is now complete.
 
 ## Mechanical
-- Use the included .DXF files located at [Hardware/Enclosure/FaceplateBACK.DXF](https://github.com/afms135/signl/blob/master/Hardware/Enclosure/FaceplateBACK.DXF) and [Hardware/Enclosure/FaceplateFRONT.DXF](https://github.com/afms135/signl/blob/master/Hardware/Enclosure/FaceplateFRONT.DXF), the faceplate can be lasercut. Online services are also available to perform this.
+- Using the included .DXF files located at [Hardware/Enclosure/FaceplateBACK.DXF](https://github.com/afms135/signl/blob/master/Hardware/Enclosure/FaceplateBACK.DXF) and [Hardware/Enclosure/FaceplateFRONT.DXF](https://github.com/afms135/signl/blob/master/Hardware/Enclosure/FaceplateFRONT.DXF), the faceplate can be lasercut. Online services are also available to perform this.
 - Locate the assembled circuit board against the lasercut components and affix using M2 machine screws.
 - Solidworks and .STEP files ([Hardware/Enclosure/Box.SLDPRT](https://github.com/afms135/signl/tree/master/Hardware/Enclosure)) have been included to allow 3D printing of a box enclosure, which may also be affixed using M2 fasteners. 
 - 3D print and attach the joystick button ([Hardware/Enclosure/JoystickButton.STEP](https://github.com/afms135/signl/blob/master/Hardware/Enclosure/JoystickButton.STEP)).
