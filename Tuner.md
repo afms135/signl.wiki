@@ -2,7 +2,7 @@ Once the key features of the project had been achieved (modifiable effect chain,
 
 # Naïve Design
 
-Rather than being implemented as a plugin, the Tuner was designed as a third GUI state. This was so that the effect chain could continue to process the audio while the incoming signal was analysed for tuning.
+Rather than being implemented as a plugin, the Tuner was designed as a third GUI state. This was so that the effect chain could continue to process the audio while the incoming signal was analysed for tuning. Because a tuner applies no processing to the signal - it merely analyses it - this stops the tuner plugin from requiring one of the precious five available spaces in the effect chain.
 
 To determine the frequency response of the incoming signal, the AudioFFT class was used - as it was already in the project, being used for the convolution reverb plugin. The peak of the FFT result was converted to a note (at equal temperment), and the distance of the peak from the exact note was displayed on the screen
 
