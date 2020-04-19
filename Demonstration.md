@@ -1,4 +1,6 @@
-It's hard to convey the versatility of the unit without a live demonstration, so we've tried our best to provide video evidence of the project in use. Our [Youtube channel](https://www.youtube.com/channel/UChTp4nFLsnpuzNy29fdVIeA) hosts these videos. This page indexes each video.
+It's hard to convey the versatility of the unit without a live demonstration, so we've tried our best to provide video evidence of the project in use. Our [Youtube channel](https://www.youtube.com/channel/UChTp4nFLsnpuzNy29fdVIeA) hosts these videos. Our [Twitter page](https://twitter.com/signlHW) has also been used to promote these demonstration videos.
+
+This page indexes each video.
 
 * **[Device Walkthrough](https://youtu.be/WcyoIrp74zg)**
 * **Individual Effects**
