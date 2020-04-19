@@ -7,7 +7,8 @@ This page documents how to reproduce the project.
 
 # Hardware guide
 ## Electronics
-- Solder all components to the main PCB, except the LCD display. The silkscreen references in the [Parts List](https://github.com/afms135/signl/wiki/Parts-List) can be used to match components to the [PCB](https://github.com/afms135/signl/tree/master/Hardware/gerbers).
+- Solder all components to the main PCB, except the LCD display. The silkscreen references in the [Parts List](https://github.com/afms135/signl/wiki/Parts-List) can be used to match components to the [PCB](https://github.com/afms135/signl/tree/master/Hardware/gerbers). To ease assembly, follow the [interactive BoM](http://afms135.github.io/signl/bom.html).
+
 - Use solder to bridge the on-board jumper, which determines the I<sup>2</sup>C address of the Audio CODEC chip. When connected to ground (marked 1 on silkscreen), the I<sup>2</sup>C address will be 0x1A.
 - Space the LCD at approximately 5mm before soldering, this will account for the joystick height allowing correct alignment to the lasercut faceplate.
 - Solder the jack breakout boards and connect via 22AWG stranded wire and molex crimped connectors.
