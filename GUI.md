@@ -14,11 +14,11 @@ The GUI class inherits from the LCD class, and provides member functions to draw
 
 ## Private Members
 
-The _putsprite_ function uses the LCD's _putpixel_ function to display a predefined image on the screen. The image is stored in a [_Sprite_](https://github.com/afms135/signl/blob/master/Software/assets/assets.h) object, which stores the pixel art of the image, and the image width. The _putsprite_ function uses this width, to update the LCD's frame buffer line-by-line. 
+The _putsprite_ function uses the LCD's _putpixel_ function to display a predefined image on the screen. The image is stored in a [_Sprite_](https://github.com/afms135/signl/blob/master/Software/assets/assets.h) object, which stores the pixel art of the image, and the image width. The _putsprite_ function uses this width to update the LCD's frame buffer line-by-line. 
 
 The _putchar_ function takes a char argument, and uses a list of [predefined Sprite objects for each letter](https://github.com/afms135/signl/blob/master/Software/assets/font.cpp) to call the _putsprite_ function.
 
-The _putstring_ function uses the _putchar_ function to write a string to the display, keeping track of a cursor and updating it when a char is written, a space is needed, or a newline character is found. This aligned all chars in the string on the display
+The _putstring_ function uses the _putchar_ function to write a string to the display, keeping track of a cursor and updating it when a char is written, a space is needed, or a newline character is found. This aligns all chars in the string on the display
 
 The _putrect_ function prints a rectangle on the display, but uses the LCD's _invpixel_ function, which allows the rectangle to be "overlayed" over an existing sprite (or char), so that both the art and the rectangle can still be seen.
 
