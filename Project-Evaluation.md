@@ -1,7 +1,3 @@
-This page will host the evaluation of the project.
-
-Did the project meet the intentions/user stories? Was it real-time? look at the marking matrix for the course...
-
 The following sections list the [User Stories](https://github.com/afms135/signl/wiki/User-Stories) defined at the outset of this project. Each section will use information from other pages of the wiki to determine if the User Story was answered by the project.
 
 ### As a user, I want to apply audio effects to my instrument without a noticable latency.
@@ -57,3 +53,7 @@ This Wiki was written to give further aid to anyone wishing to reproduce the sys
 ### As a developer, I want a template for creating new effects.
 
 Within the Wiki, a page was dedicated to help other developers understand how to [create new effects](https://github.com/afms135/signl/wiki/Effect-Design) for the project.
+
+# Conclusion
+
+The User Stories, as set out at the beginning of the project, have all been met. Audio processing effects have been created to show various ways of altering the signal in real-time. Extended goals, such as the Tuner function, were also met. 
