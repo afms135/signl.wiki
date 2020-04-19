@@ -16,11 +16,10 @@ Where _km_ is the FFT bin with the maximum value, _Fs_ is the sampling rate, and
 
 The maximum buffer size of incoming audio was found to be 32768 samples, as any more than this would cause a segmentation fault. With a linear FFT being performed, it was therefore found that the resulting resolution was 1.46Hz. Because the implementation was searching for the peak frequency - for a standard tuning guitar the fundamental frequencies on the fretboard are roughly in the range 100-1kHz - the implementation provided only three or four degrees of separation between the lower notes. This was deemed unacceptable for use as a tuning aid.
 
-<p align="left">
+<p align="center">
   <a href="https://youtu.be/tHRZgi3-ybM">
-  <img src="https://github.com/afms135/signl/blob/master/Media/Video%20Thumbnails/naivetuner.png" width=25%>
+  <img src="https://github.com/afms135/signl/blob/master/Media/Video%20Thumbnails/naivetuner.png" width=25%><br />Click here to see the Naïve Design Tuner in action.
 
-  Click here to see the Naïve Design Tuner in action.
   </a>
 </p>
 
@@ -189,12 +188,12 @@ Sine waves were generated at fixed frequencies by a Digital Audio Workstation, a
 
 Thence, the Gaussian interpolation and windowing with α=0.4 was chosen. While the results show the accuracy increase, the following video (when compared to the previous video) shows the major increase in resolution.
 
-<p align="left">
+<p align="center">
   <a href="https://youtu.be/X-FqMe5Si9E">
-  <img src="https://github.com/afms135/signl/blob/master/Media/Video%20Thumbnails/tuner.png" width=25%>
+  <img src="https://github.com/afms135/signl/blob/master/Media/Video%20Thumbnails/tuner.png" width=25%><br />Click here to see the Window & Interpolation Tuner in action.
 
-  Click here to see the Window & Interpolation Tuner in action.
   </a>
 </p>
+
 
 Now, even at low frequencies, there is enough resolution for the unit to be used as a tuning aid. The tuner adds around 40% to the CPU load of the signl software, as measured by htop on the Raspberry Pi Model 3 B+.
