@@ -1,4 +1,4 @@
-This page will document how to reproduce the project.
+This page documents how to reproduce the project.
 
 # Prerequisites
 - Main signl printed circuit [board](https://github.com/afms135/signl/tree/master/Hardware/gerbers).
