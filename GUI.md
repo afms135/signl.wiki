@@ -34,7 +34,7 @@ The third public member function is the _level\_view_, which shows the peak volu
 
 The fourth public member function is the _tuner\_view_, which shows the equal temperment note closest to the current input signal, and an indicator of how sharp or flat the input is in comparison to that note.
 
-There are three display states, which are toggled by pressing in on the joystick. In both states, the _signl\_view_ is shown, and the _param\_view_, _level\_view_ and _tuner\_view_ are toggled between the three states.
+There are three display states, which are toggled by pressing in on the joystick. In all states, the _signl\_view_ is shown, and the _param\_view_, _level\_view_ and _tuner\_view_ are toggled between the three states.
 
 # Photos
 
