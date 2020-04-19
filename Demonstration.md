@@ -10,3 +10,5 @@ It's hard to convey the versatility of the unit without a live demonstration, so
 * **Full Signal Chains**
   * **[Guitar Track](https://youtu.be/nQL_0dwuzzM)**
   * **[LoFi Beat](https://youtu.be/aZrBEt753IY)**
+* **Other Features**
+  * **[Tuner](https://youtu.be/X-FqMe5Si9E)**
