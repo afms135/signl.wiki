@@ -60,5 +60,13 @@ This page documents the features of the signl device. Make sure the device has b
 <td>If the level at the input, or after any effect in the signal chain, clips (a.k.a. peaks, i.e. exceeds 0dB), a mark will be displayed above the corresponding level bar. Shown in the image, the signal is clipping after it leaves the effect in the fourth position, but the output signal is not being clipped. This is helpful if the audio output is clipping, but the user is unsure which effect is causing it.</td>
 <td><img src="https://github.com/afms135/signl/raw/master/Media/User%20Guide/user10.jpg" width="auto"></td>
 </tr>
+<tr>
+<td>Pushing in the joystick once more changes the display state to the Tuner. This displays a note name and a horizontal bar, with a sliding rectangle. The note name is the closest equal temperment note to the current input, and the sliding rectangle shows how far the input is from the true note frequency. This can be used to help the user tune their instrument.</td>
+<td><img src="https://github.com/afms135/signl/raw/master/Media/User%20Guide/user11.png" width="auto"></td>
+</tr>
+<tr>
+<td>When the instrument is tuned, the sliding rectangle will move to the middle of the horizontal bar. A joystick push will bring the display state back round to the original parameter view. In the Tuner state, the knobs and joystick direction have no effect (other than the joystick push to switch back to the parameter view). Therefore it can also be used for a user to prevent accidentally changing settings in one of the other states.</td>
+<td><img src="https://github.com/afms135/signl/raw/master/Media/User%20Guide/user12.png" width="auto"></td>
+</tr>
 </tbody>
 </table>
