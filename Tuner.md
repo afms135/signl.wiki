@@ -6,6 +6,14 @@ Rather than being implemented as a plugin, the Tuner was designed as a third GUI
 
 To determine the frequency response of the incoming signal, the AudioFFT class was used - as it was already in the project, being used for the convolution reverb plugin. The peak of the FFT result was converted to a note (at equal temperment), and the distance of the peak from the exact note was displayed on the screen
 
+The frequency was determined using the following formula:
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/afms135/signl/master/Media/tuner_naive_eqn.gif">
+</p>
+
+Where _km_ is the FFT bin with the maximum value, _Fs_ is the sampling rate, and _N_ is the length of the `tuner_array`.
+
 The maximum buffer size of incoming audio was found to be 32768 samples, as any more than this would cause a segmentation fault. With a linear FFT being performed, it was therefore found that the resulting resolution was 1.46Hz. Because the implementation was searching for the peak frequency - for a standard tuning guitar the fundamental frequencies on the fretboard are roughly in the range 100-1kHz - the implementation provided only three or four degrees of separation between the lower notes. This was deemed unacceptable for use as a tuning aid.
 
 [Click here to see the Naïve Design Tuner in action.](https://youtu.be/tHRZgi3-ybM)
@@ -16,9 +24,27 @@ Being unable to increase the resolution (decrease the FFT bin size) without comp
 
 [This paper](http://cds.cern.ch/record/738182/files/ab-2004-023) was used as the basis for the interpolation implementation. By using Gaussian windowing of the `tuner_array` prior to the FFT, and Gaussian interpolation of the FFT results, it was expected that the measured frequency would have a far greater resolution.
 
-The window function was defined as
+The Gaussian window function was defined as:
 
-And the interpolation was defined as
+<p align="center">
+  <img src="https://raw.githubusercontent.com/afms135/signl/master/Media/tuner_window_eqn.gif">
+</p>
+
+Where _0 <= n < N_, _N_ is the length of the `tuner_array`, and _α_ is a variable.
+
+The Gaussian interpolation was defined as:
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/afms135/signl/master/Media/tuner_interp_eqn1.gif">
+</p>
+
+Where _M[km]_ is the magnitude of the bin of maximum frequency, _M[km-1]_ and _M[km+1]_ are the magnitudes of the bins to the left and right respectively.
+
+The frequency is then calculated as:
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/afms135/signl/master/Media/tuner_interp_eqn2.gif">
+</p>
 
 # Testing
 
@@ -30,8 +56,8 @@ Sine waves were generated at fixed frequencies by a Digital Audio Workstation, a
       <th rowspan=2 colspan=2>Interpolation only</th>
       <th colspan=4>Window & Interpolation</th>
    <tr>
-      <th colspan=2>alpha=1</th>
-      <th colspan=2>alpha=0.4</th>
+      <th colspan=2>α=1</th>
+      <th colspan=2>α=0.4</th>
    </tr>
    <tr>
       <th>Measured (Hz)</td>
