@@ -54,7 +54,7 @@ This Wiki was written to give further aid to anyone wishing to reproduce the sys
 
 ### As a developer, I want a template for creating new effects.
 
-Within the Wiki, a page was dedicated to help other developers understand how to [create new effects](https://github.com/afms135/signl/wiki/Effect-Design) for the project.
+Within the Wiki, a page was dedicated to help other developers understand how to [create new effects](https://github.com/afms135/signl/wiki/Effect-Design) for the project, as well as detailed pages for each of the current effects to help developers to modify or extend these effects.
 
 # Conclusion
 
