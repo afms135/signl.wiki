@@ -27,7 +27,7 @@ An instrument was plugged into Input A of the Audio Interface. This input was in
   <img src="https://github.com/afms135/signl/blob/master/Media/Latencytest1.png">
 </p>
 
-This setup generated the baseline measurement of 0.7ms.
+Both inputs were recorded by the DAW, and the waveforms compared. This setup generated the baseline measurement of 0.7ms.
 
 The connection from Output A to Input B was removed. Instead, Output A was connected to the signl hardware. The output of the signl hardware was connected to Input B. Nothing was changed to the internal routing of the Audio interface, nor to the DAW.
 
