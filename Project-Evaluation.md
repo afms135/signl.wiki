@@ -56,4 +56,8 @@ Within the Wiki, a page was dedicated to help other developers understand how to
 
 # Conclusion
 
-The User Stories, as set out at the beginning of the project, have all been met. Audio processing effects have been created to show various ways of altering the signal in real-time. Extended goals, such as the Tuner function, were also met. 
+The User Stories, as set out at the beginning of the project, have all been met. Audio processing effects have been created to show various ways of altering the signal in real-time. These include effects using IIR filters (EQ), FIR filters (Reverb), nonlinear equations (Overdrive, Saturation), amplitude modulation (Tremolo), state-based amplitude modulation (Noise Gate), and additive signals (Vinyl). 
+
+[More effects were identified](https://github.com/afms135/signl/issues), but have not yet been created. However, the various methods of altering the audio signal listed above prove that there is the ability for many different interesting effects to be built for the _signl_ project in the future.
+
+Extended goals, such as the Tuner function, were also met. 
