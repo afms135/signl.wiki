@@ -17,11 +17,11 @@ This page documents the features of the signl device. Make sure the device has b
 <table>
 <tbody>
 <tr>
-<td width=55%>When the software is first started, the default empty signal chain is loaded in. This is evidenced by the empty line at the top of the screen. The upwards arrow indicates which position in the chain we are currently modifying. By default, this is the first position (farthest to the left).</td>
-<td width=45%><img src="https://github.com/afms135/signl/raw/master/Media/User%20Guide/user00b.jpg" width="auto"> </td>
+<td width=45%>When the software is first started, the default empty signal chain is loaded in. This is evidenced by the empty line at the top of the screen. The upwards arrow indicates which position in the chain we are currently modifying. By default, this is the first position (farthest to the left).</td>
+<td width=55%><img src="https://github.com/afms135/signl/raw/master/Media/User%20Guide/user00b.jpg" width="auto"> </td>
 </tr>
 <tr>
-<td>To add an effect into the current position, the joystick is moved up or down, scrolling through the installed effects in alphabetical order. The name of the effect is displayed in the bar in the middle of the screen, and the four adjustable parameters aredisplayed in the bottom of the screen. Black bars over each parameter name indicate the current value of each parameter.</td>
+<td>To add an effect into the current position, the joystick is moved up or down, scrolling through the installed effects in alphabetical order. The name of the effect is displayed in the bar in the middle of the screen, and the four adjustable parameters are displayed in the bottom of the screen. Black bars over each parameter name indicate the current value of each parameter.</td>
 <td><img src="https://github.com/afms135/signl/raw/master/Media/User%20Guide/user01.jpg" width="auto"></td>
 </tr>
 <tr>
@@ -37,7 +37,7 @@ This page documents the features of the signl device. Make sure the device has b
 <td><img src="https://github.com/afms135/signl/raw/master/Media/User%20Guide/user04.jpg" width="auto"></td>
 </tr>
 <tr>
-<td>Note that the parameters of any effect in the chain will remain constant, until the effect is selected (by moving left or right along the chain until the arrow is displayed under the effect), and the parameter knobs are adjusted.</td>
+<td>Note that the parameters of any effect in the chain will remain constant, until the parameter knobs are adjusted while the effect is selected (by moving left or right along the chain until the arrow is displayed under the effect).</td>
 <td><img src="https://github.com/afms135/signl/raw/master/Media/User%20Guide/user05.jpg" width="auto"></td>
 </tr>
 <tr>
