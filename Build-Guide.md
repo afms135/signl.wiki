@@ -27,13 +27,16 @@ The electronics construction is now complete.
 - 3D print and attach the joystick button ([Hardware/Enclosure/JoystickButton.STEP](https://github.com/afms135/signl/blob/master/Hardware/Enclosure/JoystickButton.STEP)).
 - Optionally: To mark the inputs and outputs (and make it look great!), designs for a [vinyl graphic](https://github.com/afms135/signl/blob/master/Hardware/Enclosure/Faceplate%20Graphics.pdf) are available. Simply print onto self-adhesive vinyl sheet and adhere it to the faceplate.
 
-![](https://github.com/afms135/signl/blob/master/Media/MidAssembly.jpg)
+<p align="center">
+  <img src="https://github.com/afms135/signl/blob/master/Media/MidAssembly.jpg" width=40%>
+  <img src="https://github.com/afms135/signl/blob/master/Media/Photo.jpg" width=40%>
+</p>
 
 The mechanical construction of the project is complete.
 
 # Software Installation
 
-The hardware can also be configured using the `setup.sh` script in the repository.
+The software can be configured using the `setup.sh` script in the repository. Alternatively, the following steps can be followed.
 
 **1. Pi Configuration**
 
