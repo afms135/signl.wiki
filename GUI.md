@@ -24,15 +24,17 @@ The _putrect_ function prints a rectangle on the display, but uses the LCD's _in
 
 ## Public Members
 
-The GUI class provides three public member functions to show different information of the audio effect chain. These functions use the private members to build up full display screens.
+The GUI class provides four public member functions to show different information of the audio effect chain. These functions use the private members to build up full display screens.
 
 The first public member function is the _signl\_view_. This displays a sprite for each effect currently in the signal chain on the top half of the screen.
 
 The second public member function is the _param\_view_, which is used to show the name of the current effect, and the name and value of its variable parameters. It also shows an arrow beneath the signal chain to indicate which parameter is currently selected.
 
-the third public member function is the _level\_view_, which shows the peak volume level bars for each position in the effect chain over the last #BUFFER_LENGTH number of samples.
+The third public member function is the _level\_view_, which shows the peak volume level bars for each position in the effect chain over the last #BUFFER_LENGTH number of samples.
 
-There are two display states, which are toggled by pressing in on the joystick. In both states, the _signl\_view_ is shown, and the _param\_view_ and _level\_view_ are toggled between the two states.
+The fourth public member function is the _tuner\_view_, which shows the equal temperment note closest to the current input signal, and an indicator of how sharp or flat the input is in comparison to that note.
+
+There are three display states, which are toggled by pressing in on the joystick. In both states, the _signl\_view_ is shown, and the _param\_view_, _level\_view_ and _tuner\_view_ are toggled between the three states.
 
 # Photos
 
@@ -41,3 +43,5 @@ The top row shows photos of the display in _param\_view_. The bottom row shows _
 ![GUI Photos](https://github.com/afms135/signl/blob/master/Media/gui_photos.jpg)
 
 It has proven slightly difficult to achieve high quality photos of the screen because it is quite reflective.
+
+[The next page in the wiki](https://github.com/afms135/signl/wiki/Tuner) discusses the _tuner\_view_.
