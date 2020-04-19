@@ -36,9 +36,11 @@ When the joystick is pushed in, the [GUI](https://github.com/afms135/signl/wiki/
 
 ### As a user, I want an easy-to-understand interface.
 
-To achieve a simple, understandable interface, the hardware interface was limited to four knobs and one joystick. The display is a 128x64 pixel LCD, allowing enough information to be delivered to the user about the state of the current effects chain.
+To achieve a simple, understandable interface, the hardware interface was limited to four knobs and one joystick. The display is a 128x64 pixel LCD, allowing enough information to be delivered to the user about the state of the current effects chain without the user being overloaded with stats and information. This was a deliberate design choice to ensure that any musician could use the unit, no matter their level of tech-literacy.
 
 ### As a user, I want a portable, low cost unit.
+
+The project requires no external hardware (screens, keyboards etc.) after installation is complete.
 
 An enclosure for the unit was designed, although due to manufacturing limitations imposed by unforseen quarantining, it was not fully realised. However, is was designed with a half-rack width, for use with other consumer audio units. The full unit is powered by the Raspberry Pi power cable.
 
