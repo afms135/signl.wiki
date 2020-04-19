@@ -186,7 +186,7 @@ Sine waves were generated at fixed frequencies by a Digital Audio Workstation, a
    </tr>
 </table>
 
-Thence, the Gaussian interpolation and windowing with α=0.4 was chosen. While the results show the accuracy increase, the following video (when compared to the previous video) shows the major increase in resolution.
+Thence, the Gaussian interpolation and windowing with α=0.4 was chosen. While the results show the accuracy increase, the following video (when compared to the previous video) shows the major increase in resolution - watch as the rectangle marker moves continuously as the pitch of the input changes.
 
 <p align="center">
   <a href="https://youtu.be/X-FqMe5Si9E">
@@ -195,5 +195,6 @@ Thence, the Gaussian interpolation and windowing with α=0.4 was chosen. While t
   </a>
 </p>
 
+The video also shows that the effect processing is unaltered by the fact that the display is in the Tuner mode.
 
 Now, even at low frequencies, there is enough resolution for the unit to be used as a tuning aid. The tuner adds around 40% to the CPU load of the signl software, as measured by htop on the Raspberry Pi Model 3 B+.
