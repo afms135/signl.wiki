@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://youtu.be/AYRzLQji43U">
-  <img src="https://github.com/afms135/signl/blob/master/Media/Video%20Thumbnails/reverb.png" width=25%>
+  <img src="https://github.com/afms135/signl/blob/master/Media/Video%20Thumbnails/reverb.png" width=25%><br />Click for an example of this effect in action.
   </a>
 </p>
 
