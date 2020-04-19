@@ -15,6 +15,8 @@ The following table lists the effects currently made, the latency incurred by th
 |[Tremolo](https://github.com/afms135/signl/wiki/Tremolo)|An amplitude modulation effect.|Period; Cut; Fade; Level|17.2 (757 samples @ 44.1kHz)|51.6|[Link](https://youtu.be/sro5m3ehwaQ)|
 |[Vinyl](https://github.com/afms135/signl/wiki/Vinyl)|A combined filter and additive noise effect to simulate the effect of some low-fidelity analog hardware.|Noise; Scratch; Filter; Dry-wet|17.2 (758 samples @ 44.1kHz)|52.3|[Link](https://youtu.be/Z1icfRjlE8I)|
 
+Because the `jackd` daemon handles the audio input and output, the only way an effect can increase the latency is through internal buffering - i.e. an effect storing the input samples for some time before releasing them. The Reverb effect uses this technique. The other effects simply need to complete their processing during one sample period. If an effect was unable to complete its processing, it would not increase the latency, but rather cause a glitch or a pop in the audio output.
+
 # Latency Testing
 
 The plugin latencies were measured using a Digital Audio Workstation (DAW) and an Audio Interface.
