@@ -1,4 +1,4 @@
-Once the jey features of the project had been achieved (modifiable effect chain, real-time processing, tunable parameters, visual feedback), all was left to do was to create more plugins. One [idea](https://github.com/afms135/signl/issues/10), highlighted on the 4th of March, was to have a plugin which could help a guitarist (or musician with some other instrument) tune. 
+Once the key features of the project had been achieved (modifiable effect chain, real-time processing, tunable parameters, visual feedback), all was left to do was to create more plugins. One [idea](https://github.com/afms135/signl/issues/10), highlighted on the 4th of March, was to have a plugin which could help a guitarist (or musician with some other instrument) tune. 
 
 # Naïve Design
 
@@ -185,4 +185,4 @@ Thence, the Gaussian interpolation and windowing with alpha=0.4 was chosen. Whil
 
 [Click here to see the Window & Interpolation Tuner in action.](https://youtu.be/X-FqMe5Si9E)
 
-Now, even at low frequencies, there is enough resolution for the unit to be used as a tuning aid.
+Now, even at low frequencies, there is enough resolution for the unit to be used as a tuning aid. The tuner adds around 40% to the CPU load of the signl software, as measured by htop on the Raspberry Pi Model 3 B+.
