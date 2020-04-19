@@ -157,6 +157,6 @@ Sine waves were generated at fixed frequencies by a Digital Audio Workstation, a
 
 Thence, the Gaussian interpolation and windowing with alpha=0.4 was chosen. While the results show the accuracy increase, the following video (when compared to the previous video) shows the major increase in resolution.
 
-[Click here to see the Window & Interpolation Tuner in action.](https://youtu.be/GDtxCbnRau4)
+[Click here to see the Window & Interpolation Tuner in action.](https://youtu.be/X-FqMe5Si9E)
 
 Now, even at low frequencies, there is enough resolution for the unit to be used as a tuning aid.
