@@ -1,4 +1,8 @@
-[Click here for an example of this effect in action.](https://youtu.be/G-kbv8MkwMc)
+<p align="center">
+  <a href="https://youtu.be/G-kbv8MkwMc">
+  <img src="https://github.com/afms135/signl/blob/master/Media/Video%20Thumbnails/saturation.png" width=25%>
+  </a>
+</p>
 
 # Design 
 
