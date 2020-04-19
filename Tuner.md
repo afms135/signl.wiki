@@ -1,6 +1,6 @@
 Once the jey features of the project had been achieved (modifiable effect chain, real-time processing, tunable parameters, visual feedback), all was left to do was to create more plugins. One [idea](https://github.com/afms135/signl/issues/10), highlighted on the 4th of March, was to have a plugin which could help a guitarist (or musician with some other instrument) tune. 
 
-# Naive Design
+# Naïve Design
 
 Rather than being implemented as a plugin, the Tuner was designed as a third GUI state. This was so that the effect chain could continue to process the audio while the incoming signal was analysed for tuning.
 
@@ -8,7 +8,7 @@ To determine the frequency response of the incoming signal, the AudioFFT class w
 
 The maximum buffer size of incoming audio was found to be 32768 samples, as any more than this would cause a segmentation fault. With a linear FFT being performed, it was therefore found that the resulting resolution was 1.46Hz. Because the implementation was searching for the peak frequency - for a standard tuning guitar the fundamental frequencies on the fretboard are roughly in the range 100-1kHz - the implementation provided only three or four degrees of separation between the lower notes. This was deemed unacceptable for use as a tuning aid.
 
-[Click here to see the Naive Design Tuner in action.](https://youtu.be/tHRZgi3-ybM)
+[Click here to see the Naïve Design Tuner in action.](https://youtu.be/tHRZgi3-ybM)
 
 # Gaussian Interpolation Design
 
