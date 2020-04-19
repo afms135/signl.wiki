@@ -14,6 +14,17 @@ This page documents the features of the signl device. Make sure the device has b
 * **F:** The Outputs - One 1/4" TRS jack for each line level and headphone level audio outputs.
 
 # Software Overview
+
+A breif overview of the features of the unit are available in the following video.
+
+<p align="center">
+  <a href="https://youtu.be/WcyoIrp74zg">
+  <img src="https://github.com/afms135/signl/blob/master/Media/Video%20Thumbnails/walkthrough.png" width=25%>
+  </a>
+</p>
+
+A more in-depth walkthrough is presented in the table below.
+
 <table>
 <tbody>
 <tr>
