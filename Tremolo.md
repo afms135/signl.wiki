@@ -12,7 +12,7 @@ The **Period** parameter adjusts the half-period of the square wave modulator fr
 
 The **Cut** parameter adjusts the volume reduction applied to the audio during the 'low' phase of the modulator, from 0. (no reduction) to 1. (silenced). Default value is 1.
 
-The **Fade** parameter adjusts the slew rate of the modulator, from 0. (switch from 'high' phase to 'low' phase in a single sample) to 1. (switch from 'high' phase to 'low' phase in a Period number of samples. Defualt value is 0.1.
+The **Fade** parameter adjusts the slew rate of the modulator, from 0. (switch from 'high' phase to 'low' phase in a single sample) to 1. (switch from 'high' phase to 'low' phase in a **Period** number of samples. Defualt value is 0.1.
 
 The **Level** parameter can be used to attenuate the output signal from this effect, from 0. (full attenuation) to 1. (no attenuation). Default value is 1.
 
