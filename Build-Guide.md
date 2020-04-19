@@ -13,7 +13,9 @@ This page documents how to reproduce the project.
 - Solder the jack breakout boards and connect via 22AWG stranded wire and molex crimped connectors.
 - Connect signl to the Raspberry Pi GPIO via a [40-pin GPIO female-female cable](https://thepihut.com/products/gpio-ribbon-cable-for-raspberry-pi-40-pins).
 
+
 ![](https://github.com/afms135/signl/blob/master/Media/PCBreal.jpeg)
+![](https://github.com/afms135/signl/blob/master/Media/PCBreal_front.jpeg)
 
 The electronics construction is now complete.
 
