@@ -20,3 +20,8 @@ As the porject is open-source, other possible user stories involved software dev
 
 * As a developer, I want clear instructions for reproducing the hardware and software.
 * As a developer, I want a template for creating new effects.
+
+
+***
+
+The rest of the wiki documents the project, attempting to fulfil these user stories.
