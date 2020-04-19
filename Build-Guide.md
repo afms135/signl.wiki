@@ -12,6 +12,7 @@ This page will document how to reproduce the project.
 - Space the LCD at approximately 5mm before soldering, this will account for the joystick height allowing correct alignment to the lasercut faceplate.
 - Solder the jack breakout boards and connect via 22AWG stranded wire and molex crimped connectors.
 - Connect signl to the Raspberry Pi GPIO via a [40-pin GPIO female-female cable](https://thepihut.com/products/gpio-ribbon-cable-for-raspberry-pi-40-pins).
+
 ![](https://github.com/afms135/signl/blob/master/Media/PCBreal.jpeg)
 
 The electronics construction is now complete.
@@ -21,6 +22,7 @@ The electronics construction is now complete.
 - Locate the assembled circuit board against the lasercut components and affix using M2 machine screws.
 - Solidworks and .STEP files ([Hardware/Enclosure/Box.SLDPRT](https://github.com/afms135/signl/tree/master/Hardware/Enclosure)) have been included to allow 3D printing of a box enclosure, which may also be affixed using M2 fasteners. 
 - 3D print and attach the joystick button ([Hardware/Enclosure/JoystickButton.STEP](https://github.com/afms135/signl/blob/master/Hardware/Enclosure/JoystickButton.STEP)).
+
 ![](https://github.com/afms135/signl/blob/master/Media/MidAssembly.jpg)
 
 The mechanical construction of the project is complete.
